@@ -103182,6 +103182,218 @@
         }
     },
     {
+        "code": "PR-213/20-086H",
+        "element_jp": "雷",
+        "name_jp": "アリゼー",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "FINAL FANTASY XIV"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-213.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-213.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-214/20-106R",
+        "element_jp": "水",
+        "name_jp": "アルフィノ",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "FINAL FANTASY XIV"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-214.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-214.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-215/13-135S",
+        "element_jp": "雷",
+        "name_jp": "ウリエンジェ",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "FINAL FANTASY XIV"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-215.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-215.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-216/23-079R",
+        "element_jp": "雷",
+        "name_jp": "エスティニアン",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-216.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-216.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-217/20-090H",
+        "element_jp": "雷",
+        "name_jp": "グ・ラハ・ティア",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "opus20/thunder.html",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "FINAL FANTASY XIV"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-217.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-217.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-218/23-085R",
+        "element_jp": "雷",
+        "name_jp": "クルル ［XIV］",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-218.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-218.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-219/12-124L",
+        "element_jp": "雷/水",
+        "name_jp": "サンクレッド",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "FINAL FANTASY XIV"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-219.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-219.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-220/23-106H",
+        "element_jp": "",
+        "name_jp": "タタル",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-220.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-220.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-221/23-094C",
+        "element_jp": "雷",
+        "name_jp": "ヤ・シュトラ",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "opus23/thunder.html",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-221.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-221.png"
+            ]
+        }
+    },
+    {
         "code": "PR-222/27-028H",
         "element_jp": "氷",
         "name_jp": "シーモア",
@@ -103303,6 +103515,31 @@
             ],
             "full": [
                 "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-226.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-227",
+        "element_jp": "水",
+        "name_jp": "ティーダ",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY X",
+        "original_title": "FINAL FANTASY X",
+        "category": "ff10|LisaFujise",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA",
+            "CHARACTER ILLUSTRATION: Lisa Fujise"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-227.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-227.png"
             ]
         }
     },
@@ -106403,6 +106640,3224 @@
             ],
             "full": [
                 "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-230.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-231/27-061C",
+        "element_jp": "土",
+        "name_jp": "クルル",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY V",
+        "original_title": "FINAL FANTASY V",
+        "category": "ff5|RikaOkazaki",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Rika Okazaki"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-231.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-231.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-232/16-058R",
+        "element_jp": "風",
+        "name_jp": "フィーナ",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY RESONANCE",
+        "original_title": "FINAL FANTASY RESONANCE",
+        "category": "ffre",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "FINAL FANTASY RESONANCE"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-232_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-232_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-001H",
+        "element_jp": "火",
+        "name_jp": "アーロン",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY X",
+        "original_title": "FINAL FANTASY X",
+        "category": "ff10|GenKobayashi",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA",
+            "CHARACTER ILLUSTRATION: Gen Kobayashi"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-001H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-001H_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-001H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-001H_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-002C",
+        "element_jp": "火",
+        "name_jp": "イフリート",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY EXPLORERS",
+        "original_title": "FINAL FANTASY EXPLORERS",
+        "category": "ffex",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-002C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-002C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-003H",
+        "element_jp": "火",
+        "name_jp": "エドガー",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VI",
+        "original_title": "FINAL FANTASY VI",
+        "category": "ff6",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "IMAGE ILLUSTRATION: &copy; YOSHITAKA AMANO"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-003H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-003H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-004R",
+        "element_jp": "火",
+        "name_jp": "ガードスコーピオン",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VII REMAKE",
+        "original_title": "FINAL FANTASY VII REMAKE",
+        "category": "ffvii_remake",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-004R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-004R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-005C",
+        "element_jp": "火",
+        "name_jp": "侍",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XI",
+        "original_title": "FINAL FANTASY XI",
+        "category": "ff11",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-005C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-005C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-006C",
+        "element_jp": "火",
+        "name_jp": "サラマンダー",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY IX",
+        "original_title": "FINAL FANTASY Ⅸ",
+        "category": "ff9",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-006C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-006C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-007L",
+        "element_jp": "火",
+        "name_jp": "ジェクト",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY X",
+        "original_title": "FINAL FANTASY X",
+        "category": "ff10|GenKobayashi",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA",
+            "CHARACTER ILLUSTRATION: Gen Kobayashi"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-007L.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-007L_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-007L.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-007L_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-008C",
+        "element_jp": "火",
+        "name_jp": "ジタン",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY IX",
+        "original_title": "FINAL FANTASY Ⅸ",
+        "category": "ff9",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-008C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-008C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-009C",
+        "element_jp": "火",
+        "name_jp": "バンガ族",
+        "expansion_number": "30",
+        "image_source": "MOOGLE BOUNTY MAYHEM BOARD GAME",
+        "original_title": "MOOGLE BOUNTY MAYHEM BOARD GAME",
+        "category": "mbm",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Ryoma Ito"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-009C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-009C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-010C",
+        "element_jp": "火",
+        "name_jp": "ビビ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY IX",
+        "original_title": "FINAL FANTASY Ⅸ",
+        "category": "ff9",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-010C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-010C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-011R",
+        "element_jp": "火",
+        "name_jp": "ブランク",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY IX",
+        "original_title": "FINAL FANTASY Ⅸ",
+        "category": "ff9",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-011R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-011R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-012R",
+        "element_jp": "火",
+        "name_jp": "マーカス",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY IX",
+        "original_title": "FINAL FANTASY Ⅸ",
+        "category": "ff9",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-012R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-012R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-013C",
+        "element_jp": "火",
+        "name_jp": "マズルカ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "FINAL FANTASY BRAVE EXVIUS",
+        "category": "ffbe",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-013C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-013C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-014L",
+        "element_jp": "火",
+        "name_jp": "マッシュ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VI",
+        "original_title": "FINAL FANTASY VI",
+        "category": "ff6",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "IMAGE ILLUSTRATION: &copy; YOSHITAKA AMANO"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-014L.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-014L.png"
+            ]
+        }
+    },
+    {
+        "code": "30-015R",
+        "element_jp": "火",
+        "name_jp": "ルーネス",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY III 3D REMAKE",
+        "original_title": "FINAL FANTASY III",
+        "category": "ff3",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-015R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-015R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-016H",
+        "element_jp": "火",
+        "name_jp": "ルールー",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY X",
+        "original_title": "FINAL FANTASY X",
+        "category": "ff10|MihokoIshii",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA",
+            "CHARACTER ILLUSTRATION: Mihoko Ishii"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-016H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-016H_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-016H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-016H_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-017C",
+        "element_jp": "火",
+        "name_jp": "レオンハルト",
+        "expansion_number": "30",
+        "image_source": "PICTLOGICA FINAL FANTASY",
+        "original_title": "PICTLOGICA FINAL FANTASY",
+        "category": "p_ffne",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Developed by Jupiter."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-017C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-017C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-018C",
+        "element_jp": "氷",
+        "name_jp": "青魔道士",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XI",
+        "original_title": "FINAL FANTASY XI",
+        "category": "ff11",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-018C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-018C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-019R",
+        "element_jp": "氷",
+        "name_jp": "アライア・ランダル",
+        "expansion_number": "30",
+        "image_source": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "category": "wotv_ffbe",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Co-Developed by gumi Inc."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-019R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-019R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-020R",
+        "element_jp": "氷",
+        "name_jp": "オメガ",
+        "expansion_number": "30",
+        "image_source": "THEATRHYTHM FINAL FANTASY",
+        "original_title": "THEATRHYTHM FINAL FANTASY",
+        "category": "t_ff",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Developed by indieszero Co., Ltd."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-020R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-020R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-021H",
+        "element_jp": "氷",
+        "name_jp": "ガストラ帝国のシド",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VI",
+        "original_title": "FINAL FANTASY VI",
+        "category": "ff6",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "opus30/ice.html",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "IMAGE ILLUSTRATION: &copy; YOSHITAKA AMANO"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-021H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-021H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-022C",
+        "element_jp": "氷",
+        "name_jp": "グレン",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VII REBIRTH",
+        "original_title": "FINAL FANTASY VII REBIRTH",
+        "category": "ffvii_rebirth",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-022C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-022C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-023H",
+        "element_jp": "氷",
+        "name_jp": "シーモア",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY X",
+        "original_title": "FINAL FANTASY X",
+        "category": "ff10|MikiYamashita",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA",
+            "CHARACTER ILLUSTRATION: Miki Yamashita"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-023H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-023H_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-023H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-023H_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-024C",
+        "element_jp": "氷",
+        "name_jp": "スティクス",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY LEGENDS II",
+        "original_title": "FINAL FANTASY LEGENDS II",
+        "category": "ffl2",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-024C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-024C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-025C",
+        "element_jp": "氷",
+        "name_jp": "ストラゴス",
+        "expansion_number": "30",
+        "image_source": "PICTLOGICA FINAL FANTASY",
+        "original_title": "PICTLOGICA FINAL FANTASY",
+        "category": "p_ffne",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Developed by Jupiter."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-025C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-025C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-026R",
+        "element_jp": "氷",
+        "name_jp": "ゼノス",
+        "expansion_number": "30",
+        "image_source": "DISSIDIA FINAL FANTASY -Arcade-",
+        "original_title": "DISSIDIA FINAL FANTASY -Arcade-",
+        "category": "dffac",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; KOEI TECMO GAMES/SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-026R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-026R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-027C",
+        "element_jp": "氷",
+        "name_jp": "セリス",
+        "expansion_number": "30",
+        "image_source": "PICTLOGICA FINAL FANTASY",
+        "original_title": "PICTLOGICA FINAL FANTASY",
+        "category": "p_ffne",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Developed by Jupiter."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-027C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-027C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-028H",
+        "element_jp": "氷",
+        "name_jp": "フィーナ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "FINAL FANTASY BRAVE EXVIUS",
+        "category": "ffbe|YukihiroKajimoto",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Yukihiro Kajimoto"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-028H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-028H_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-028H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-028H_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-029R",
+        "element_jp": "氷",
+        "name_jp": "フレースヴェルグ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-029R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-029R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-030C",
+        "element_jp": "氷",
+        "name_jp": "ミニファイター",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY TACTICS S",
+        "original_title": "FINAL FANTASY TACTICS S",
+        "category": "fft_s|RyomaIto",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX Powered by Matrix",
+            "CHARACTER DESIGN: Ryoma Ito"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-030C.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-030C_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-030C.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-030C_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-031C",
+        "element_jp": "氷",
+        "name_jp": "モーグリ ［XIII-2］",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIII-2",
+        "original_title": "FINAL FANTASY XIII-2",
+        "category": "ff13-2",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-031C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-031C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-032L",
+        "element_jp": "氷",
+        "name_jp": "ロカ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "FINAL FANTASY BRAVE EXVIUS",
+        "category": "ffbe|KaedeYamaguchi",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Kaede Yamaguchi"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-032L.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-032L_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-032L.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-032L_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-033C",
+        "element_jp": "氷",
+        "name_jp": "ログザ・オウィス",
+        "expansion_number": "30",
+        "image_source": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "category": "wotv_ffbe",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Co-Developed by gumi Inc."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-033C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-033C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-034L",
+        "element_jp": "氷",
+        "name_jp": "ロック",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VI",
+        "original_title": "FINAL FANTASY VI",
+        "category": "ff6",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "opus30/ice.html",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "IMAGE ILLUSTRATION: &copy; YOSHITAKA AMANO"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-034L.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-034L.png"
+            ]
+        }
+    },
+    {
+        "code": "30-035C",
+        "element_jp": "風",
+        "name_jp": "ヴィエラ族",
+        "expansion_number": "30",
+        "image_source": "MOOGLE BOUNTY MAYHEM BOARD GAME",
+        "original_title": "MOOGLE BOUNTY MAYHEM BOARD GAME",
+        "category": "mbm",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Ryoma Ito"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-035C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-035C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-036L",
+        "element_jp": "風",
+        "name_jp": "雲神ビスマルク",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-036L.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-036L.png"
+            ]
+        }
+    },
+    {
+        "code": "30-037H",
+        "element_jp": "風",
+        "name_jp": "エアリス",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VII REMAKE",
+        "original_title": "FINAL FANTASY VII REMAKE",
+        "category": "ffvii_remake",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-037H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-037H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-038R",
+        "element_jp": "風",
+        "name_jp": "ゴードン",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY II",
+        "original_title": "FINAL FANTASY II",
+        "category": "ff2|YasushiHasegawa",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Yasushi Hasegawa"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-038R.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-038R_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-038R.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-038R_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-041R",
+        "element_jp": "風",
+        "name_jp": "デブチョコボ",
+        "expansion_number": "30",
+        "image_source": "Chocobo's Crystal Hunt",
+        "original_title": "Chocobo's Crystal Hunt",
+        "category": "cch",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-041R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-041R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-042C",
+        "element_jp": "風",
+        "name_jp": "ドリュアス",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY EXPLORERS",
+        "original_title": "FINAL FANTASY EXPLORERS",
+        "category": "ffex",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-042C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-042C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-043H",
+        "element_jp": "風",
+        "name_jp": "ヒルダ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY II",
+        "original_title": "FINAL FANTASY II",
+        "category": "ff2|RinaYoshiura",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Rina Yoshiura"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-043H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-043H_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-043H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-043H_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-044L",
+        "element_jp": "風",
+        "name_jp": "フィックブリクス",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XI",
+        "original_title": "FINAL FANTASY XI",
+        "category": "ff11|FumioMinagawa",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Fumio Minagawa"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-044L.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-044L_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-044L.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-044L_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-045R",
+        "element_jp": "風",
+        "name_jp": "フェレーナ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XI",
+        "original_title": "FINAL FANTASY XI",
+        "category": "ff11|FumioMinagawa",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Fumio Minagawa"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-045R.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-045R_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-045R.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-045R_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-046C",
+        "element_jp": "風",
+        "name_jp": "フリオニール",
+        "expansion_number": "30",
+        "image_source": "PICTLOGICA FINAL FANTASY",
+        "original_title": "PICTLOGICA FINAL FANTASY",
+        "category": "p_ffne",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Developed by Jupiter."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-046C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-046C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-047H",
+        "element_jp": "風",
+        "name_jp": "ポネ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "FINAL FANTASY BRAVE EXVIUS",
+        "category": "ffbe",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-047H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-047H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-048R",
+        "element_jp": "風",
+        "name_jp": "マレブランケ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIII-2",
+        "original_title": "FINAL FANTASY XIII-2",
+        "category": "ff13-2",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-048R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-048R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-049C",
+        "element_jp": "風",
+        "name_jp": "ユフィ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VII REMAKE",
+        "original_title": "FINAL FANTASY VII REMAKE",
+        "category": "ffvii_remake",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-049C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-049C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-050C",
+        "element_jp": "風",
+        "name_jp": "ル・シア",
+        "expansion_number": "30",
+        "image_source": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "category": "wotv_ffbe",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Co-Developed by gumi Inc."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-050C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-050C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-051C",
+        "element_jp": "風",
+        "name_jp": "レッドXIII",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VII REMAKE",
+        "original_title": "FINAL FANTASY VII REMAKE",
+        "category": "ffvii_remake",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-051C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-051C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-052R",
+        "element_jp": "土",
+        "name_jp": "アルバート",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-052R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-052R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-053H",
+        "element_jp": "土",
+        "name_jp": "ウォーリアオブライト",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY",
+        "original_title": "FINAL FANTASY",
+        "category": "ff1",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "IMAGE ILLUSTRATION: &copy; YOSHITAKA AMANO"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-053H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-053H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-054C",
+        "element_jp": "土",
+        "name_jp": "エンケ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY X",
+        "original_title": "FINAL FANTASY X",
+        "category": "ff10|RubiAsami",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA",
+            "CHARACTER ILLUSTRATION: Rubi Asami"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-054C.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-054C_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-054C.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-054C_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-055R",
+        "element_jp": "土",
+        "name_jp": "オベロン・ハインドラ",
+        "expansion_number": "30",
+        "image_source": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "category": "wotv_ffbe",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Co-Developed by gumi Inc."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-055R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-055R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-056C",
+        "element_jp": "土",
+        "name_jp": "ガリフ族",
+        "expansion_number": "30",
+        "image_source": "MOOGLE BOUNTY MAYHEM BOARD GAME",
+        "original_title": "MOOGLE BOUNTY MAYHEM BOARD GAME",
+        "category": "mbm",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Ryoma Ito"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-056C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-056C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-057H",
+        "element_jp": "土",
+        "name_jp": "キマリ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY X",
+        "original_title": "FINAL FANTASY X",
+        "category": "ff10|RubiAsami",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA",
+            "CHARACTER ILLUSTRATION: Rubi Asami"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-057H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-057H_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-057H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-057H_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-058C",
+        "element_jp": "土",
+        "name_jp": "グラディエーター",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY TACTICS S",
+        "original_title": "FINAL FANTASY TACTICS S",
+        "category": "fft_s|RyomaIto",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX Powered by Matrix",
+            "CHARACTER DESIGN: Ryoma Ito"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-058C.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-058C_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-058C.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-058C_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-059L",
+        "element_jp": "土",
+        "name_jp": "シン",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY X",
+        "original_title": "FINAL FANTASY X",
+        "category": "ff10|GenKobayashi",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA",
+            "CHARACTER ILLUSTRATION: Gen Kobayashi"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-059L.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-059L_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-059L.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-059L_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-061C",
+        "element_jp": "土",
+        "name_jp": "ティファ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VII REMAKE",
+        "original_title": "FINAL FANTASY VII REMAKE",
+        "category": "ffvii_remake",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-061C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-061C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-062C",
+        "element_jp": "土",
+        "name_jp": "ビッグス",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VII REBIRTH",
+        "original_title": "FINAL FANTASY VII REBIRTH",
+        "category": "ffvii_rebirth",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-062C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-062C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-063C",
+        "element_jp": "土",
+        "name_jp": "ビラン",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY X",
+        "original_title": "FINAL FANTASY X",
+        "category": "ff10|RubiAsami",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA",
+            "CHARACTER ILLUSTRATION: Rubi Asami"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-063C.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-063C_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-063C.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-063C_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-064C",
+        "element_jp": "土",
+        "name_jp": "フェンリル",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY EXPLORERS",
+        "original_title": "FINAL FANTASY EXPLORERS",
+        "category": "ffex",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-064C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-064C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-065C",
+        "element_jp": "土",
+        "name_jp": "フューネラル",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY TACTICS",
+        "original_title": "FINAL FANTASY TACTICS",
+        "category": "fft",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-065C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-065C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-066R",
+        "element_jp": "土",
+        "name_jp": "ベヒーモス零式",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIII-2",
+        "original_title": "FINAL FANTASY XIII-2",
+        "category": "ff13-2",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-066R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-066R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-067R",
+        "element_jp": "土",
+        "name_jp": "リノラ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "FINAL FANTASY BRAVE EXVIUS",
+        "category": "ffbe",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-067R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-067R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-069H",
+        "element_jp": "雷",
+        "name_jp": "アルス",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY III",
+        "original_title": "FINAL FANTASY III",
+        "category": "ff3|YukihiroKajimoto",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Yukihiro Kajimoto"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-069H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-069H_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-069H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-069H_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-070R",
+        "element_jp": "雷",
+        "name_jp": "アルド",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XI",
+        "original_title": "FINAL FANTASY XI",
+        "category": "ff11|FumioMinagawa",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Fumio Minagawa"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-070R.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-070R_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-070R.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-070R_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-071C",
+        "element_jp": "雷",
+        "name_jp": "アルトアレール",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-071C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-071C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-072C",
+        "element_jp": "雷",
+        "name_jp": "イクシオン",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY LEGENDS II",
+        "original_title": "FINAL FANTASY LEGENDS II",
+        "category": "ffl2",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-072C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-072C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-073C",
+        "element_jp": "雷",
+        "name_jp": "踊り子",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY TACTICS S",
+        "original_title": "FINAL FANTASY TACTICS S",
+        "category": "fft_s|RyomaIto",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX Powered by Matrix",
+            "CHARACTER DESIGN: Ryoma Ito"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-073C.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-073C_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-073C.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-073C_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-074C",
+        "element_jp": "雷",
+        "name_jp": "ガーランド",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY I・II ADVANCE",
+        "original_title": "FINAL FANTASY I・II ADVANCE",
+        "category": "ff_1.2_ta",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-074C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-074C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-075C",
+        "element_jp": "雷",
+        "name_jp": "カイアス",
+        "expansion_number": "30",
+        "image_source": "PICTLOGICA FINAL FANTASY",
+        "original_title": "PICTLOGICA FINAL FANTASY",
+        "category": "p_ffne",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Developed by Jupiter."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-075C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-075C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-076L",
+        "element_jp": "雷",
+        "name_jp": "クラウド",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VII G-BIKE",
+        "original_title": "FINAL FANTASY VII G-BIKE",
+        "category": "ff7_gb",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-076L.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-076L.png"
+            ]
+        }
+    },
+    {
+        "code": "30-077R",
+        "element_jp": "雷",
+        "name_jp": "ザックス",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VII REBIRTH",
+        "original_title": "FINAL FANTASY VII REBIRTH",
+        "category": "ffvii_rebirth",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-077R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-077R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-078C",
+        "element_jp": "雷",
+        "name_jp": "シーク族",
+        "expansion_number": "30",
+        "image_source": "MOOGLE BOUNTY MAYHEM BOARD GAME",
+        "original_title": "MOOGLE BOUNTY MAYHEM BOARD GAME",
+        "category": "mbm",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Ryoma Ito"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-078C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-078C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-079C",
+        "element_jp": "雷",
+        "name_jp": "シド・ガーロンド",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-079C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-079C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-080L",
+        "element_jp": "雷",
+        "name_jp": "シャントット",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XI",
+        "original_title": "FINAL FANTASY XI",
+        "category": "ff11|FumioMinagawa",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Fumio Minagawa"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-080L.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-080L.png"
+            ]
+        }
+    },
+    {
+        "code": "30-081R",
+        "element_jp": "雷",
+        "name_jp": "ドン・トンベリ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIII-2",
+        "original_title": "FINAL FANTASY XIII-2",
+        "category": "ff13-2",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-081R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-081R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-082H",
+        "element_jp": "雷",
+        "name_jp": "バルバラ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY LEGENDS",
+        "original_title": "FINAL FANTASY LEGENDS",
+        "category": "ffl",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-082H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-082H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-083H",
+        "element_jp": "雷",
+        "name_jp": "武神ラーヴァナ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-083H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-083H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-084C",
+        "element_jp": "雷",
+        "name_jp": "ラムザ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+        "original_title": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+        "category": "fftic",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-084C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-084C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-085R",
+        "element_jp": "雷",
+        "name_jp": "ルティアル・オウィス",
+        "expansion_number": "30",
+        "image_source": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "category": "wotv_ffbe",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Co-Developed by gumi Inc."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-085R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-085R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-086C/6-106H",
+        "element_jp": "水",
+        "name_jp": "アイメリク",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-086C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-086C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-087C",
+        "element_jp": "水",
+        "name_jp": "エーコ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY IX",
+        "original_title": "FINAL FANTASY Ⅸ",
+        "category": "ff9",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-087C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-087C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-088R",
+        "element_jp": "水",
+        "name_jp": "ガーネット",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY IX",
+        "original_title": "FINAL FANTASY Ⅸ",
+        "category": "ff9",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-088R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-088R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-089C",
+        "element_jp": "水",
+        "name_jp": "ガーンズバック",
+        "expansion_number": "30",
+        "image_source": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "category": "wotv_ffbe",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Co-Developed by gumi Inc."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-089C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-089C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-090C",
+        "element_jp": "水",
+        "name_jp": "クイナ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY IX",
+        "original_title": "FINAL FANTASY Ⅸ",
+        "category": "ff9",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-090C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-090C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-091C",
+        "element_jp": "水",
+        "name_jp": "白魔道士",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY TACTICS S",
+        "original_title": "FINAL FANTASY TACTICS S",
+        "category": "fft_s|RyomaIto",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX Powered by Matrix",
+            "CHARACTER DESIGN: Ryoma Ito"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-091C.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-091C_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-091C.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-091C_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-092R",
+        "element_jp": "水",
+        "name_jp": "スタイナー",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY IX",
+        "original_title": "FINAL FANTASY Ⅸ",
+        "category": "ff9",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "opus30/aqua.html",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-092R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-092R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-093R",
+        "element_jp": "水",
+        "name_jp": "ディアー",
+        "expansion_number": "30",
+        "image_source": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "category": "wotv_ffbe",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Co-Developed by gumi Inc."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-093R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-093R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-094R",
+        "element_jp": "水",
+        "name_jp": "ミドガルズオルム",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VII REBIRTH",
+        "original_title": "FINAL FANTASY VII REBIRTH",
+        "category": "ffvii_rebirth",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-094R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-094R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-095C",
+        "element_jp": "水",
+        "name_jp": "メロイ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "FINAL FANTASY BRAVE EXVIUS",
+        "category": "ffbe",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-095C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-095C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-096L",
+        "element_jp": "水",
+        "name_jp": "ユウナ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY X",
+        "original_title": "FINAL FANTASY X",
+        "category": "ff10",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA",
+            "IMAGE ILLUSTRATION: &copy; YOSHITAKA AMANO"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-096L.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-096L.png"
+            ]
+        }
+    },
+    {
+        "code": "30-097C",
+        "element_jp": "水",
+        "name_jp": "リヴァイアサン",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY EXPLORERS",
+        "original_title": "FINAL FANTASY EXPLORERS",
+        "category": "ffex",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-097C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-097C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-098H",
+        "element_jp": "水",
+        "name_jp": "ルキア",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-098H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-098H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-099H",
+        "element_jp": "水",
+        "name_jp": "レイラ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY II",
+        "original_title": "FINAL FANTASY II",
+        "category": "ff2|YukihiroKajimoto",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Yukihiro Kajimoto"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-099H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-099H_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-099H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-099H_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-100L",
+        "element_jp": "水",
+        "name_jp": "レフィア",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY III",
+        "original_title": "FINAL FANTASY III",
+        "category": "ff3|YukihiroKajimoto",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Yukihiro Kajimoto"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-100L.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-100L_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-100L.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-100L_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-101H",
+        "element_jp": "水",
+        "name_jp": "ワッカ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY X",
+        "original_title": "FINAL FANTASY X",
+        "category": "ff10|MihokoIshii",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "opus30/aqua.html",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA",
+            "CHARACTER ILLUSTRATION: Mihoko Ishii"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-101H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-101H_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-101H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-101H_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-102C",
+        "element_jp": "水",
+        "name_jp": "ン・モゥ族",
+        "expansion_number": "30",
+        "image_source": "MOOGLE BOUNTY MAYHEM BOARD GAME",
+        "original_title": "MOOGLE BOUNTY MAYHEM BOARD GAME",
+        "category": "mbm",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Ryoma Ito"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-102C.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-102C.png"
+            ]
+        }
+    },
+    {
+        "code": "30-103L",
+        "element_jp": "光",
+        "name_jp": "アルテマウェポン",
+        "expansion_number": "30",
+        "image_source": "MOBIUS FINAL FANTASY",
+        "original_title": "MOBIUS FINAL FANTASY",
+        "category": "mobiusff",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Yu Cheng Hong"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-103L.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-103L.png"
+            ]
+        }
+    },
+    {
+        "code": "30-104H",
+        "element_jp": "光",
+        "name_jp": "ジェーダン・ランダル",
+        "expansion_number": "30",
+        "image_source": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "original_title": "WAR OF THE VISIONS: FINAL FANTASY BRAVE EXVIUS",
+        "category": "wotv_ffbe",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Co-Developed by gumi Inc."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-104H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-104H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-105L",
+        "element_jp": "闇",
+        "name_jp": "セフィロス",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VII",
+        "original_title": "FINAL FANTASY VII",
+        "category": "ff7",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-105L.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-105L_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-105L.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-105L_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-106H",
+        "element_jp": "闇",
+        "name_jp": "闇の王",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XI",
+        "original_title": "FINAL FANTASY XI",
+        "category": "ff11",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: SUEMI Jun"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-106H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-106H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-107H",
+        "element_jp": "火/氷",
+        "name_jp": "ティナ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VI",
+        "original_title": "FINAL FANTASY VI",
+        "category": "ff6",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "opus30/multi.html",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "IMAGE ILLUSTRATION: &copy; YOSHITAKA AMANO"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-107H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-107H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-108R",
+        "element_jp": "火/氷",
+        "name_jp": "ライトニング",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIII-2",
+        "original_title": "FINAL FANTASY XIII-2",
+        "category": "ff13-2",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "opus30/multi.html",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-108R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-108R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-109R",
+        "element_jp": "氷/風",
+        "name_jp": "クジャ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY IX",
+        "original_title": "FINAL FANTASY Ⅸ",
+        "category": "ff9",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-109R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-109R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-110H",
+        "element_jp": "氷/風",
+        "name_jp": "皇帝",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY II",
+        "original_title": "FINAL FANTASY II",
+        "category": "ff2|YasushiHasegawa",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "opus30/multi.html",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Yasushi Hasegawa"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-110H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-110H_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-110H.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-110H_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-111H",
+        "element_jp": "風/土",
+        "name_jp": "ガウ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VI",
+        "original_title": "FINAL FANTASY VI",
+        "category": "ff6",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "IMAGE ILLUSTRATION: &copy; YOSHITAKA AMANO"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-111H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-111H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-112R",
+        "element_jp": "風/土",
+        "name_jp": "マリア",
+        "expansion_number": "30",
+        "image_source": "PICTLOGICA FINAL FANTASY",
+        "original_title": "PICTLOGICA FINAL FANTASY",
+        "category": "p_ffne",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Developed by Jupiter."
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-112R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-112R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-113R",
+        "element_jp": "土/雷",
+        "name_jp": "クラウド",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY VII REBIRTH",
+        "original_title": "FINAL FANTASY VII REBIRTH",
+        "category": "ffvii_rebirth",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA/ROBERTO FERRARI"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-113R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-113R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-114H",
+        "element_jp": "土/雷",
+        "name_jp": "ミンフィリア",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-114H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-114H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-115R",
+        "element_jp": "雷/水",
+        "name_jp": "ミュモル",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XI",
+        "original_title": "FINAL FANTASY XI",
+        "category": "ff11",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Fumio Minagawa"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-115R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-115R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-116H",
+        "element_jp": "雷/水",
+        "name_jp": "ヤズマット",
+        "expansion_number": "30",
+        "image_source": "MOOGLE BOUNTY MAYHEM BOARD GAME",
+        "original_title": "MOOGLE BOUNTY MAYHEM BOARD GAME",
+        "category": "mbm",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "opus30/multi.html",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Ryoma Ito"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-116H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-116H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-117R",
+        "element_jp": "水/火",
+        "name_jp": "ティーダ",
+        "expansion_number": "30",
+        "image_source": "DISSIDIA FINAL FANTASY -Arcade-",
+        "original_title": "DISSIDIA FINAL FANTASY -Arcade-",
+        "category": "dffac",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; KOEI TECMO GAMES/SQUARE ENIX",
+            "CHARACTER DESIGN: TETSUYA NOMURA"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-117R.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-117R.png"
+            ]
+        }
+    },
+    {
+        "code": "30-118H",
+        "element_jp": "水/火",
+        "name_jp": "フライヤ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY IX",
+        "original_title": "FINAL FANTASY Ⅸ",
+        "category": "ff9",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-118H.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-118H.png"
+            ]
+        }
+    },
+    {
+        "code": "30-119S",
+        "element_jp": "氷",
+        "name_jp": "イエティ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-119S.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-119S.png"
+            ]
+        }
+    },
+    {
+        "code": "30-120S",
+        "element_jp": "氷",
+        "name_jp": "エマネラン",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-120S.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-120S.png"
+            ]
+        }
+    },
+    {
+        "code": "30-121S",
+        "element_jp": "氷",
+        "name_jp": "オルシュファン",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14|YasushiHasegawa",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Yasushi Hasegawa"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-121S.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-121S_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-121S.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-121S_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-122S",
+        "element_jp": "氷",
+        "name_jp": "ニーズヘッグ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-122S.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-122S.png"
+            ]
+        }
+    },
+    {
+        "code": "30-123S",
+        "element_jp": "氷",
+        "name_jp": "フォルタン伯爵",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-123S.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-123S.png"
+            ]
+        }
+    },
+    {
+        "code": "30-124S",
+        "element_jp": "雷",
+        "name_jp": "騎竜神トールダン",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-124S.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-124S.png"
+            ]
+        }
+    },
+    {
+        "code": "30-125S",
+        "element_jp": "雷",
+        "name_jp": "クァールレギナ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-125S.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-125S.png"
+            ]
+        }
+    },
+    {
+        "code": "30-126S",
+        "element_jp": "雷",
+        "name_jp": "シド・ガーロンド",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-126S.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-126S.png"
+            ]
+        }
+    },
+    {
+        "code": "30-127S",
+        "element_jp": "雷",
+        "name_jp": "タタル",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14|KodaiOkamoto",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Kodai Okamoto"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-127S.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-127S_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-127S.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-127S_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-128S",
+        "element_jp": "氷",
+        "name_jp": "イゼル",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14|KodaiOkamoto",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Kodai Okamoto"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-128S.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-128S_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-128S.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-128S_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-129S",
+        "element_jp": "雷",
+        "name_jp": "アルフィノ",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14|KodaiOkamoto",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Kodai Okamoto"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-129S.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-129S_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-129S.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-129S_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "30-130S",
+        "element_jp": "雷",
+        "name_jp": "エスティニアン",
+        "expansion_number": "30",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14|YasushiHasegawa",
+        "promo_info": "",
+        "starter_info": "",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Yasushi Hasegawa"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-130S.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/opus30/30-130S_FL.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-130S.png",
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/opus30/30-130S_FL.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-233/8-042L",
+        "element_jp": "氷",
+        "name_jp": "魔人フィーナ",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY RESONANCE",
+        "original_title": "FINAL FANTASY RESONANCE",
+        "category": "ffre",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "opus8/ice.html",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "FINAL FANTASY RESONANCE"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-233.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-233.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-235/30-083H",
+        "element_jp": "雷",
+        "name_jp": "武神ラーヴァナ",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY XIV",
+        "original_title": "FINAL FANTASY XIV",
+        "category": "ff14",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-235.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-235.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-236/21-010H",
+        "element_jp": "火",
+        "name_jp": "タイヴァス",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY BRAVE EXVIUS\n Designed by SQUARE ENIX IMAGE STUDIO",
+        "original_title": "FINAL FANTASY BRAVE EXVIUS\n Designed by SQUARE ENIX IMAGE STUDIO",
+        "category": "ffbe",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "Designed by SQUARE ENIX IMAGE STUDIO",
+            "FINAL FANTASY BRAVE EXVIUS"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-236.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-236.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-237/19-058R",
+        "element_jp": "土",
+        "name_jp": "ジェノバ・SYNTHESIS",
+        "expansion_number": "",
+        "image_source": "CHARACTER ILLUSTRATION: Suranaki",
+        "original_title": "",
+        "category": "mobiusff",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "CHARACTER ILLUSTRATION: Suranaki",
+            "MOBIUS FINAL FANTASY"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-237.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-237.png"
+            ]
+        }
+    },
+    {
+        "code": "PR-238/13-048H",
+        "element_jp": "風",
+        "name_jp": "バルフレア",
+        "expansion_number": "",
+        "image_source": "FINAL FANTASY TACTICS THE WAR OF THE LIONS",
+        "original_title": "FINAL FANTASY TACTICS THE WAR OF THE LIONS",
+        "category": "ffts",
+        "promo_info": "",
+        "starter_info": "◯",
+        "filter_link": "opus13/wind.html",
+        "copyright": [
+            "&copy; SQUARE ENIX",
+            "FINAL FANTASY TACTICS THE WAR OF THE LIONS"
+        ],
+        "images_jp": {
+            "thumbs": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/thumb/pr/PR-238.png"
+            ],
+            "full": [
+                "http://www.square-enix-shop.com/jp/ff-tcg/card/cimg/large/pr/PR-238.png"
             ]
         }
     }

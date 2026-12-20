@@ -61902,10 +61902,11 @@
         "power": "9000",
         "category_1": "VII",
         "category_2": null,
-        "multicard": "0",
+        "multicard": "1",
         "ex_burst": "0",
         "set": [
-            "Dawn of Heroes"
+            "Dawn of Heroes",
+            "Memories of Life"
         ],
         "name_en": "Tifa",
         "type_en": "Forward",
@@ -61917,9 +61918,11 @@
         "text_ja": "ブレイブ[[br]]   ティファは対戦相手の召喚獣やアビリティによってはダル状態にならない。[[br]]   ティファがフィールドに出たとき、手札を2枚捨てる。[[br]]   《2》：このターン、ティファは追加で1回アタックできる。このアビリティのコストはフィールドにあるバックアップから生み出されるCPでしか支払えない。",
         "images_en": {
             "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/20-077L_FL_eg.jpg",
                 "https://fftcg.cdn.sewest.net/images/cards/thumbs/20-077L_eg.jpg"
             ],
             "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/20-077L_FL_eg.jpg",
                 "https://fftcg.cdn.sewest.net/images/cards/full/20-077L_eg.jpg"
             ]
         }
@@ -63871,10 +63874,11 @@
         "power": "7000",
         "category_1": "VI",
         "category_2": null,
-        "multicard": "0",
+        "multicard": "1",
         "ex_burst": "0",
         "set": [
-            "Beyond Destiny"
+            "Beyond Destiny",
+            "Memories of Life"
         ],
         "name_en": "Cyan",
         "type_en": "Forward",
@@ -63886,9 +63890,11 @@
         "text_ja": "カイエンがフィールドに出たとき、あなたは《X》を支払ってもよい。そうしたとき、[[i]]X[[/]] に支払ったコスト1につき、《C》を得る。《X》は5までしか支払えない。[[br]]   《C》：ターン終了時までカイエンのパワーを+3000する。[[br]]   《C》：フォワード1体を選ぶ。それに3000ダメージを与える。[[br]]   《C》《C》《C》《C》《C》：対戦相手のコントロールするすべてのフォワードに9000ダメージを与える。",
         "images_en": {
             "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/21-004L_FL_eg.jpg",
                 "https://fftcg.cdn.sewest.net/images/cards/thumbs/21-004L_eg.jpg"
             ],
             "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/21-004L_FL_eg.jpg",
                 "https://fftcg.cdn.sewest.net/images/cards/full/21-004L_eg.jpg"
             ]
         }
@@ -85096,10 +85102,11 @@
         "power": "10000",
         "category_1": "MOBIUS &middot; X",
         "category_2": "X",
-        "multicard": "0",
+        "multicard": "1",
         "ex_burst": "0",
         "set": [
-            "Tears of the Planet"
+            "Tears of the Planet",
+            "Memories of Life"
         ],
         "name_en": "Vegnagun",
         "type_en": "Forward",
@@ -85111,9 +85118,11 @@
         "text_ja": "ヴェグナガンがフィールドからブレイクゾーンに置かれたとき、【カード名(ヴェグナガン)】1枚をサーチし、ダル状態でフィールドに出してもよい。[[br]]闇属性のカードを1枚捨てる：ヴェグナガンをアクティブにする。カードを1枚引く。このアビリティは1ターンに1度しか使えない。[[br]]ブレイクゾーンにある【カード名(ヴェグナガン)】2枚をゲームから除外する：対戦相手のコントロールするすべてのフォワードをブレイクする。",
         "images_en": {
             "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/25-105L_FL_eg.jpg",
                 "https://fftcg.cdn.sewest.net/images/cards/thumbs/25-105L_eg.jpg"
             ],
             "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/25-105L_FL_eg.jpg",
                 "https://fftcg.cdn.sewest.net/images/cards/full/25-105L_eg.jpg"
             ]
         }
@@ -108074,6 +108083,4504 @@
         }
     },
     {
+        "id": 4643,
+        "code": "30-001H",
+        "image": "{\"6\": {\"alt\": \"30-001H\", \"title\": \"30-001H\", \"filename\": \"images/cards/full/30-001H_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "H",
+        "cost": "5",
+        "power": "0",
+        "category_1": "X",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Auron",
+        "type_en": "Backup",
+        "job_en": "Guardian",
+        "text_en": "You can discard 2 [[i]]Category X[[/]] cards (instead of paying the CP cost) to cast Auron.[[br]]When Auron enters the field, choose 1 Forward of cost 2 or less in your Break Zone. Play it onto the field.",
+        "name_ja": "アーロン",
+        "type_ja": "バックアップ",
+        "job_ja": "ガード",
+        "text_ja": "アーロンはコストを支払う代わりに手札から【カテゴリ(X)】のカード2枚を捨てることでキャストすることができる。[[br]]アーロンがフィールドに出たとき、あなたのブレイクゾーンにあるコスト2以下のフォワード1枚を選ぶ。それをフィールドに出す。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-001H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-001H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-001H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-001H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4644,
+        "code": "30-002C",
+        "image": "{\"1\": {\"alt\": \"30-002C\", \"title\": \"30-002C\", \"filename\": \"images/cards/full/30-002C_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "0",
+        "category_1": "FFEX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "1",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Ifrit",
+        "type_en": "Summon",
+        "job_en": "",
+        "text_en": "[[ex]]EX BURST[[/]] Choose 1 Forward. Deal it 5000 damage. If it is a Multi-Element Forward, deal it 8000 damage instead.",
+        "name_ja": "イフリート",
+        "type_ja": "召喚獣",
+        "job_ja": "",
+        "text_ja": "[[ex]]EX BURST[[/]] フォワード1体を選ぶ。それに5000ダメージを与える。それが多属性のフォワードの場合、代わりにそれに8000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-002C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-002C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4645,
+        "code": "30-003H",
+        "image": "{\"1\": {\"alt\": \"30-003H\", \"title\": \"30-003H\", \"filename\": \"images/cards/full/30-003H_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "H",
+        "cost": "5",
+        "power": "8000",
+        "category_1": "VI",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Edgar",
+        "type_en": "Forward",
+        "job_en": "King",
+        "text_en": "When Edgar enters the field, reveal the top 2 cards of your deck. Add up to 2 Fire cards among them to your hand and put the rest of the cards into the Break Zone.[[br]]《ダル》: Choose 1 Forward. Deal it 4000 damage. If you control 5 or more Fire Characters, deal it 8000 damage instead.",
+        "name_ja": "エドガー",
+        "type_ja": "フォワード",
+        "job_ja": "王",
+        "text_ja": "エドガーがフィールドに出たとき、デッキのカードを上から2枚公開する。その中から火属性のカードを最大2枚まで手札に加え、残りをブレイクゾーンに置く。[[br]]《ダル》：フォワード1体を選ぶ。それに4000ダメージを与える。あなたが火属性のキャラクターを5体以上コントロールしている場合、代わりにそれに8000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-003H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-003H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4646,
+        "code": "30-004R",
+        "image": "{\"1\": {\"alt\": \"30-004R\", \"title\": \"30-004R\", \"filename\": \"images/cards/full/30-004R_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "R",
+        "cost": "2",
+        "power": "9000",
+        "category_1": "VII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Scorpion Sentinel",
+        "type_en": "Monster",
+        "job_en": "War Machine",
+        "text_en": "If you don't control a Forward other than Scorpion Sentinel, Scorpion Sentinel also becomes a Forward with 9000 power.[[br]]When Scorpion Sentinel is put from the field into the Break Zone, choose 1 Forward. Deal it 7000 damage.",
+        "name_ja": "ガードスコーピオン",
+        "type_ja": "モンスター",
+        "job_ja": "兵器",
+        "text_ja": "あなたがガードスコーピオン以外のフォワードをコントロールしていない場合、ガードスコーピオンはパワー9000のフォワードとしても扱う。[[br]]ガードスコーピオンがフィールドからブレイクゾーンに置かれたとき、フォワード1体を選ぶ。それに7000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-004R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-004R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4647,
+        "code": "30-005C",
+        "image": "{\"1\": {\"alt\": \"30-005C\", \"title\": \"30-005C\", \"filename\": \"images/cards/full/30-005C_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "0",
+        "category_1": "XI",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Samurai",
+        "type_en": "Backup",
+        "job_en": "Standard Unit",
+        "text_en": "When Samurai enters the field, reveal the top card of your deck. If it is a [[i]]Job Samurai[[/]] or a [[i]]Card Name Samurai[[/]], add it to your hand.",
+        "name_ja": "侍",
+        "type_ja": "バックアップ",
+        "job_ja": "一般兵",
+        "text_ja": "侍がフィールドに出たとき、あなたのデッキの1番上のカードを公開する。それが【ジョブ/カード名(侍)】の場合、それを手札に加える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-005C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-005C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4648,
+        "code": "30-006C",
+        "image": "{\"1\": {\"alt\": \"30-006C\", \"title\": \"30-006C\", \"filename\": \"images/cards/full/30-006C_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "C",
+        "cost": "7",
+        "power": "9000",
+        "category_1": "IX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Amarant",
+        "type_en": "Forward",
+        "job_en": "Fighter",
+        "text_en": "When Amarant enters the field, choose 1 Forward opponent controls. Deal it 9000 damage. Then, you may search for 1 [[i]]Category IX[[/]] Forward and add it to your hand.",
+        "name_ja": "サラマンダー",
+        "type_ja": "フォワード",
+        "job_ja": "闘士",
+        "text_ja": "サラマンダーがフィールドに出たとき、対戦相手のコントロールするフォワード1体を選ぶ。それに9000ダメージを与える。その後、【カテゴリ(IX)】のフォワード1枚をサーチし、手札に加えてもよい。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-006C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-006C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4649,
+        "code": "30-007L",
+        "image": "{\"6\": {\"alt\": \"30-007L\", \"title\": \"30-007L\", \"filename\": \"images/cards/full/30-007L_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "L",
+        "cost": "4",
+        "power": "9000",
+        "category_1": "X",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Jecht",
+        "type_en": "Forward",
+        "job_en": "Guardian",
+        "text_en": "When Jecht is chosen by your opponent's ability of a Forward, deal that Forward 10000 damage.[[br]]Remove 1 [[i]]Card Name Jecht[[/]] or [[i]]Card Name Sin[[/]] in your Break Zone from the game: Choose 1 Forward. Deal it 10000 damage. You can only use this ability during your turn and only once per turn.",
+        "name_ja": "ジェクト",
+        "type_ja": "フォワード",
+        "job_ja": "ガード",
+        "text_ja": "ジェクトが対戦相手のフォワードのアビリティによって選ばれたとき、そのフォワードに10000ダメージを与える。[[br]]ブレイクゾーンにある【カード名(ジェクト)】か【カード名(シン)】1枚をゲームから除外する：フォワード1体を選ぶ。それに10000ダメージを与える。このアビリティはあなたのターンにしか使えず、1ターンに1度しか使えない。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-007L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-007L_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-007L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-007L_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4650,
+        "code": "30-008C",
+        "image": "{\"1\": {\"alt\": \"30-008C\", \"title\": \"30-008C\", \"filename\": \"images/cards/full/30-008C_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "5000",
+        "category_1": "IX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Zidane",
+        "type_en": "Forward",
+        "job_en": "Tantalus Member/Thief",
+        "text_en": "When Zidane enters the field, you may discard 1 card. When you do so, draw 1 card. If the discarded card is a [[i]]Category IX[[/]] card, until the end of the turn, Zidane also gains +3000 power and Haste.",
+        "name_ja": "ジタン",
+        "type_ja": "フォワード",
+        "job_ja": "タンタラス/盗賊",
+        "text_ja": "ジタンがフィールドに出たとき、手札を1枚捨ててもよい。そうしたとき、カードを1枚引く。捨てたカードが【カテゴリ(IX)】の場合、追加でターン終了時までジタンのパワーを+3000し、ヘイストを得る。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-008C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-008C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4651,
+        "code": "30-009C",
+        "image": "{\"1\": {\"alt\": \"30-009C\", \"title\": \"30-009C\", \"filename\": \"images/cards/full/30-009C_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "0",
+        "category_1": "MBM",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Bangaa",
+        "type_en": "Backup",
+        "job_en": "Standard Unit",
+        "text_en": "When Bangaa enters the field, reveal the top 4 cards of your deck. Add 1 Ice or Water Character among them to your hand and return the other cards to the bottom of your deck in any order.",
+        "name_ja": "バンガ族",
+        "type_ja": "バックアップ",
+        "job_ja": "一般兵",
+        "text_ja": "バンガ族がフィールドに出たとき、デッキのカードを上から4枚公開する。その中から氷属性か水属性のキャラクターカード1枚を手札に加え、残りをデッキの1番下に好きな順番で置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-009C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-009C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4652,
+        "code": "30-010C",
+        "image": "{\"1\": {\"alt\": \"30-010C\", \"title\": \"30-010C\", \"filename\": \"images/cards/full/30-010C_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "0",
+        "category_1": "IX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Vivi",
+        "type_en": "Backup",
+        "job_en": "Black Mage",
+        "text_en": "When Vivi enters the field, you may search for 1 [[i]]Job Black Mage[[/]] or [[i]]Card Name Black Mage[[/]] and add it to your hand.",
+        "name_ja": "ビビ",
+        "type_ja": "バックアップ",
+        "job_ja": "黒魔道士",
+        "text_ja": "ビビがフィールドに出たとき、【ジョブ/カード名(黒魔道士)】か【カード名(黒魔道師)】1枚をサーチし、手札に加えてもよい。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-010C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-010C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4653,
+        "code": "30-011R",
+        "image": "{\"1\": {\"alt\": \"30-011R\", \"title\": \"30-011R\", \"filename\": \"images/cards/full/30-011R_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "R",
+        "cost": "3",
+        "power": "7000",
+        "category_1": "IX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Blank",
+        "type_en": "Forward",
+        "job_en": "Tantalus Member/Thief",
+        "text_en": "When Blank or a [[i]]Job Thief[[/]] enters your field, your opponent removes the top card of their deck from the game.[[br]]When a card is removed from your opponent's deck from the game, choose 1 Forward opponent controls. Deal it 3000 damage for each [[i]]Job Thief[[/]] you control.",
+        "name_ja": "ブランク",
+        "type_ja": "フォワード",
+        "job_ja": "タンタラス/盗賊",
+        "text_ja": "あなたのフィールドにブランクか【ジョブ(盗賊)】1体が出るたび、対戦相手はデッキのカードを上から1枚ゲームから除外する。[[br]]対戦相手のデッキからカード1枚がゲームから除外されるたび、対戦相手のコントロールするフォワード1体を選ぶ。それにあなたのコントロールする【ジョブ(盗賊)】1体につき、3000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-011R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-011R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4654,
+        "code": "30-012R",
+        "image": "{\"1\": {\"alt\": \"30-012R\", \"title\": \"30-012R\", \"filename\": \"images/cards/full/30-012R_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "R",
+        "cost": "3",
+        "power": "0",
+        "category_1": "IX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "1",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Marcus",
+        "type_en": "Backup",
+        "job_en": "Tantalus Member/Thief",
+        "text_en": "[[ex]]EX BURST[[/]] When Marcus enters the field, you may search for 1 [[i]]Job Thief[[/]] Forward and add it to your hand.",
+        "name_ja": "マーカス",
+        "type_ja": "バックアップ",
+        "job_ja": "タンタラス/盗賊",
+        "text_ja": "[[ex]]EX BURST[[/]] マーカスがフィールドに出たとき、【ジョブ(盗賊)】のフォワード1枚をサーチし、手札に加えてもよい。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-012R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-012R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4655,
+        "code": "30-013C",
+        "image": "{\"1\": {\"alt\": \"30-013C\", \"title\": \"30-013C\", \"filename\": \"images/cards/full/30-013C_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "C",
+        "cost": "5",
+        "power": "0",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "1",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Mazurka",
+        "type_en": "Backup",
+        "job_en": "Hollow Keeper",
+        "text_en": "[[ex]]EX BURST[[/]][[b]] [[/]]When Mazurka enters the field, choose 1 Forward. Deal it 3000 damage for each Backup you control.",
+        "name_ja": "マズルカ",
+        "type_ja": "バックアップ",
+        "job_ja": "ホロウキーパーズ",
+        "text_ja": "[[ex]]EX BURST [[/]]マズルカがフィールドに出たとき、フォワード1体を選ぶ。それにあなたのコントロールするバックアップ1体につき、3000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-013C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-013C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4656,
+        "code": "30-014L",
+        "image": "{\"1\": {\"alt\": \"30-014L\", \"title\": \"30-014L\", \"filename\": \"images/cards/full/30-014L_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "L",
+        "cost": "3",
+        "power": "8000",
+        "category_1": "VI",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Sabin",
+        "type_en": "Forward",
+        "job_en": "Monk",
+        "text_en": "When Sabin attacks, you may play 1 [[i]]Category VI[[/]] Character of cost 5 or less from your hand onto the field.[[br]]When Sabin is put from the field into the Break Zone, you may put 1 Fire Character you control into the Break Zone. When you do so, play Sabin from the Break Zone onto the field dull.",
+        "name_ja": "マッシュ",
+        "type_ja": "フォワード",
+        "job_ja": "モンク",
+        "text_ja": "マッシュがアタックしたとき、あなたの手札からコスト5以下の【カテゴリ(VI)】のキャラクターカード1枚をフィールドに出してもよい。[[br]]マッシュがフィールドからブレイクゾーンに置かれたとき、あなたのコントロールする火属性のキャラクター1体をブレイクゾーンに置いてもよい。そうしたとき、マッシュをブレイクゾーンからダル状態でフィールドに出す。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-014L_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-014L_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4657,
+        "code": "30-015R",
+        "image": "{\"1\": {\"alt\": \"30-015R\", \"title\": \"30-015R\", \"filename\": \"images/cards/full/30-015R_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "R",
+        "cost": "2",
+        "power": "5000",
+        "category_1": "III",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Luneth",
+        "type_en": "Forward",
+        "job_en": "Warrior of Light",
+        "text_en": "When a [[i]]Job Warrior of Light[[/]] you control is put from the field into the Break Zone, gain 《C》. This effect will trigger only once per turn.[[br]]《C》《ダル》: Choose 1 Forward. Deal it 5000 damage.",
+        "name_ja": "ルーネス",
+        "type_ja": "フォワード",
+        "job_ja": "光の戦士",
+        "text_ja": "あなたのコントロールする【ジョブ(光の戦士)】がフィールドからブレイクゾーンに置かれたとき、《C》を得る。このアビリティは1ターンに1度しか発動しない。[[br]]《C》《ダル》：フォワード1体を選ぶ。それに5000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-015R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-015R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4658,
+        "code": "30-016H",
+        "image": "{\"6\": {\"alt\": \"30-016H\", \"title\": \"30-016H\", \"filename\": \"images/cards/full/30-016H_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "H",
+        "cost": "3",
+        "power": "7000",
+        "category_1": "X",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Lulu",
+        "type_en": "Forward",
+        "job_en": "Guardian",
+        "text_en": "When Lulu enters the field, select 1 of the 2 following actions.[[br]]\"Search for 1 [[i]]Card Name Wakka[[/]] and add it to your hand.\"[[br]]\"Play 1 [[i]]Card Name Wakka[[/]] of cost 4 or less from your hand onto the field.\"[[br]][[s]]Fire[[/]] 《S》: Choose 1 Forward. Deal it 7000 damage.",
+        "name_ja": "ルールー",
+        "type_ja": "フォワード",
+        "job_ja": "ガード",
+        "text_ja": "ルールーがフィールドに出たとき、以下から1つを選択する。[[br]]・【カード名(ワッカ)】1枚をサーチし、手札に加える。[[br]]・あなたの手札からコスト4以下の【カード名(ワッカ)】1枚をフィールドに出す。[[br]][[s]]ファイア[[/]] 《S》：フォワード1体を選ぶ。それに7000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-016H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-016H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-016H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-016H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4659,
+        "code": "30-017C",
+        "image": "{\"1\": {\"alt\": \"30-017C\", \"title\": \"30-017C\", \"filename\": \"images/cards/full/30-017C_eg.jpg\"}}",
+        "element": [
+            "火"
+        ],
+        "rarity": "C",
+        "cost": "4",
+        "power": "8000",
+        "category_1": "PICTLOGICA &middot; II",
+        "category_2": "II",
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Leon",
+        "type_en": "Forward",
+        "job_en": "Warrior/Rebel",
+        "text_en": "When Leon enters the field, choose 1 Forward. Deal it 5000 damage for each [[i]]Job Rebel[[/]] Forward you control.",
+        "name_ja": "レオンハルト",
+        "type_ja": "フォワード",
+        "job_ja": "戦士/反乱軍",
+        "text_ja": "レオンハルトがフィールドに出たとき、フォワード1体を選ぶ。それにあなたのコントロールする【ジョブ(反乱軍)】のフォワード1体につき、5000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-017C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-017C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4660,
+        "code": "30-018C",
+        "image": "{\"1\": {\"alt\": \"30-018C\", \"title\": \"30-018C\", \"filename\": \"images/cards/full/30-018C_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "0",
+        "category_1": "XI",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Blue Mage",
+        "type_en": "Backup",
+        "job_en": "Standard Unit",
+        "text_en": "When Blue Mage enters the field, if you have no cards in your hand, your opponent discards 1 card.",
+        "name_ja": "青魔道士",
+        "type_ja": "バックアップ",
+        "job_ja": "一般兵",
+        "text_ja": "青魔道士がフィールドに出たとき、あなたの手札が0枚の場合、対戦相手は手札を1枚捨てる。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-018C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-018C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4661,
+        "code": "30-019R",
+        "image": "{\"1\": {\"alt\": \"30-019R\", \"title\": \"30-019R\", \"filename\": \"images/cards/full/30-019R_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "R",
+        "cost": "2",
+        "power": "0",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Alaya Rundall",
+        "type_en": "Backup",
+        "job_en": "Princess",
+        "text_en": "When Alaya Rundall enters the field, if you control a Light Forward, your opponent discards 1 card.[[br]]《ダル》, put Alaya Rundall into the Break Zone: Choose 1 [[i]]Category FFBE[[/]] Forward. It gains +1000 power until the end of the turn.",
+        "name_ja": "アライア・ランダル",
+        "type_ja": "バックアップ",
+        "job_ja": "王女",
+        "text_ja": "アライア・ランダルがフィールドに出たとき、あなたが光属性のフォワードをコントロールしている場合、対戦相手は手札を1枚捨てる。[[br]]《ダル》、アライア・ランダルをブレイクゾーンに置く：【カテゴリ(FFBE)】のフォワード1体を選ぶ。ターン終了時までそれのパワーを+1000する。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-019R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-019R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4662,
+        "code": "30-020R",
+        "image": "{\"1\": {\"alt\": \"30-020R\", \"title\": \"30-020R\", \"filename\": \"images/cards/full/30-020R_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "R",
+        "cost": "2",
+        "power": "10000",
+        "category_1": "THEATRHYTHM",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Omega",
+        "type_en": "Monster",
+        "job_en": "Omega",
+        "text_en": "If either player has received 5 points of damage or more, Omega also becomes a Forward with 10000 power.[[br]]When Omega attacks or blocks, choose 1 Forward opponent controls. Dull it and Freeze it.",
+        "name_ja": "オメガ",
+        "type_ja": "モンスター",
+        "job_ja": "オメガ",
+        "text_ja": "いずれかのプレイヤーが5点以上のダメージを受けている場合、オメガはパワー10000のフォワードとしても扱う。[[br]]オメガがアタックするかブロックしたとき、対戦相手のコントロールするフォワード1体を選ぶ。それをダルにし、凍結させる。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-020R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-020R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4663,
+        "code": "30-021H",
+        "image": "{\"1\": {\"alt\": \"30-021H\", \"title\": \"30-021H\", \"filename\": \"images/cards/full/30-021H_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "H",
+        "cost": "2",
+        "power": "0",
+        "category_1": "VI",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Gestahlian Empire Cid",
+        "type_en": "Backup",
+        "job_en": "Engineer",
+        "text_en": "《ダル》: Choose 3 cards in your Break Zone. Remove them from the game. If there are 3 or more different Elements among them, your opponent discards 1 card. You can only use this ability during your turn and only once per turn.",
+        "name_ja": "ガストラ帝国のシド",
+        "type_ja": "バックアップ",
+        "job_ja": "技師",
+        "text_ja": "《ダル》：あなたのブレイクゾーンにあるカード3枚を選ぶ。それらをゲームから除外する。除外したカードの属性が3つ以上の場合、対戦相手は手札を1枚捨てる。このアビリティはあなたのターンにしか使えず、1ターンに1度しか使えない。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-021H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-021H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4664,
+        "code": "30-022C",
+        "image": "{\"1\": {\"alt\": \"30-022C\", \"title\": \"30-022C\", \"filename\": \"images/cards/full/30-022C_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "7000",
+        "category_1": "VII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Glenn",
+        "type_en": "Forward",
+        "job_en": "Wutai Interim Government Leader",
+        "text_en": "First Strike[[br]]When a Forward with First Strike you control attacks, choose 1 Character. Dull it and Freeze it.",
+        "name_ja": "グレン",
+        "type_ja": "フォワード",
+        "job_ja": "ウータイ暫定政府",
+        "text_ja": "先制攻撃[[br]]あなたのコントロールする先制攻撃を持つフォワード1体がアタックするたび、キャラクター1体を選ぶ。それをダルにし、凍結させる。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-022C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-022C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4665,
+        "code": "30-023H",
+        "image": "{\"6\": {\"alt\": \"30-023H\", \"title\": \"30-023H\", \"filename\": \"images/cards/full/30-023H_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "H",
+        "cost": "3",
+        "power": "7000",
+        "category_1": "X",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Seymour",
+        "type_en": "Forward",
+        "job_en": "Summoner",
+        "text_en": "When Seymour enters the field, choose 1 Character. If you have 3 or more Summons in your Break Zone, dull it and Freeze it. Your opponent discards 1 card.[[br]]《ダル》, remove 3 Summons in your Break Zone from the game: Choose 2 Characters. Dull them and Freeze them. Your opponent discards 1 card. You can only use this ability during your turn.",
+        "name_ja": "シーモア",
+        "type_ja": "フォワード",
+        "job_ja": "召喚士",
+        "text_ja": "シーモアがフィールドに出たとき、キャラクター1体を選ぶ。あなたのブレイクゾーンに召喚獣が3枚以上ある場合、それをダルにし、凍結させる。対戦相手は手札を1枚捨てる。[[br]]《ダル》、ブレイクゾーンにある召喚獣3枚をゲームから除外する：キャラクター2体を選ぶ。それらをダルにし、凍結させる。対戦相手は手札を1枚捨てる。このアビリティはあなたのターンにしか使えない。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-023H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-023H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-023H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-023H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4666,
+        "code": "30-024C",
+        "image": "{\"1\": {\"alt\": \"30-024C\", \"title\": \"30-024C\", \"filename\": \"images/cards/full/30-024C_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "C",
+        "cost": "1",
+        "power": "0",
+        "category_1": "FFL",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Styx",
+        "type_en": "Summon",
+        "job_en": "",
+        "text_en": "Choose 1 Ice Forward in your Break Zone. Add it to your hand.",
+        "name_ja": "スティクス",
+        "type_ja": "召喚獣",
+        "job_ja": "",
+        "text_ja": "あなたのブレイクゾーンにある氷属性のフォワード1枚を選ぶ。それを手札に加える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-024C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-024C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4667,
+        "code": "30-025C",
+        "image": "{\"1\": {\"alt\": \"30-025C\", \"title\": \"30-025C\", \"filename\": \"images/cards/full/30-025C_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "7000",
+        "category_1": "PICTLOGICA &middot; VI",
+        "category_2": "VI",
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Strago",
+        "type_en": "Forward",
+        "job_en": "Blue Mage",
+        "text_en": "When Strago enters the field, choose 1 [[i]]Category VI[[/]] Character other than [[i]]Card Name Strago[[/]] in your Break Zone. Add it to your hand.",
+        "name_ja": "ストラゴス",
+        "type_ja": "フォワード",
+        "job_ja": "青魔道士",
+        "text_ja": "ストラゴスがフィールドに出たとき、あなたのブレイクゾーンにある【カード名(ストラゴス)】以外の【カテゴリ(VI)】のキャラクターカード1枚を選ぶ。それを手札に加える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-025C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-025C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4668,
+        "code": "30-026R",
+        "image": "{\"1\": {\"alt\": \"30-026R\", \"title\": \"30-026R\", \"filename\": \"images/cards/full/30-026R_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "R",
+        "cost": "3",
+        "power": "9000",
+        "category_1": "DFF &middot; XIV",
+        "category_2": "XIV",
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Zenos",
+        "type_en": "Forward",
+        "job_en": "General",
+        "text_en": "When Zenos enters the field, choose 1 Forward you control or 1 [[i]]Job Warrior of Light[[/]] Forward opponent controls. Break it.[[br]]When a Forward other than Zenos is put from the field into the Break Zone, your opponent discards 1 card. This effect will trigger only during your turn and only once per turn.",
+        "name_ja": "ゼノス",
+        "type_ja": "フォワード",
+        "job_ja": "軍団長",
+        "text_ja": "ゼノスがフィールドに出たとき、あなたのコントロールするフォワード1体か対戦相手のコントロールする【ジョブ(光の戦士)】のフォワード1体を選ぶ。それをブレイクする。[[br]]ゼノス以外のフォワードがフィールドからブレイクゾーンに置かれたとき、対戦相手は手札を1枚捨てる。このアビリティはあなたのターンにしか発動せず、1ターンに1度しか発動しない。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-026R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-026R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4669,
+        "code": "30-027C",
+        "image": "{\"1\": {\"alt\": \"30-027C\", \"title\": \"30-027C\", \"filename\": \"images/cards/full/30-027C_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "0",
+        "category_1": "PICTLOGICA &middot; VI",
+        "category_2": "VI",
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Celes",
+        "type_en": "Backup",
+        "job_en": "Opera Singer",
+        "text_en": "《ダル》, put Celes into the Break Zone: Choose 1 auto-ability. Your opponent pays 《3》 or cancel its effect.",
+        "name_ja": "セリス",
+        "type_ja": "バックアップ",
+        "job_ja": "オペラ歌手",
+        "text_ja": "《ダル》、セリスをブレイクゾーンに置く：オートアビリティ1つを選ぶ。対戦相手が《3》を支払わない限り、それの効果を無効にする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-027C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-027C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4670,
+        "code": "30-028H",
+        "image": "{\"6\": {\"alt\": \"30-028H\", \"title\": \"30-028H\", \"filename\": \"images/cards/full/30-028H_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "H",
+        "cost": "4",
+        "power": "6000",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Fina",
+        "type_en": "Forward",
+        "job_en": "Blue Mage",
+        "text_en": "When Fina enters the field, reveal the top 3 cards of your deck. Add up to 2 [[i]]Category FFBE[[/]] Characters among them to your hand and put the rest of the cards into the Break Zone.",
+        "name_ja": "フィーナ",
+        "type_ja": "フォワード",
+        "job_ja": "青魔道士",
+        "text_ja": "フィーナがフィールドに出たとき、デッキのカードを上から3枚公開する。その中から【カテゴリ(FFBE)】のキャラクターカードを最大2枚まで手札に加え、残りをブレイクゾーンに置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-028H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-028H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-028H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-028H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4671,
+        "code": "30-029R",
+        "image": "{\"1\": {\"alt\": \"30-029R\", \"title\": \"30-029R\", \"filename\": \"images/cards/full/30-029R_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "R",
+        "cost": "4",
+        "power": "8000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Hraesvelgr",
+        "type_en": "Forward",
+        "job_en": "The First Brood",
+        "text_en": "When Hraesvelgr is put from the field into the Break Zone, select 1 of the 3 following actions.[[br]]\"Your opponent randomly discards 2 cards.\"[[br]]\"Choose 1 dull Forward. Deal it 10000 damage.\"[[br]]\"Search for 1 [[i]]Card Name Hraesvelgr[[/]] and play it onto the field dull.\"",
+        "name_ja": "フレースヴェルグ",
+        "type_ja": "フォワード",
+        "job_ja": "七大天竜",
+        "text_ja": "フレースヴェルグがフィールドからブレイクゾーンに置かれたとき、以下から1つを選択する。[[br]]・対戦相手は無作為に手札を2枚捨てる。[[br]]・ダル状態のフォワード1体を選ぶ。それに10000ダメージを与える。[[br]]・【カード名(フレースヴェルグ)】1枚をサーチし、ダル状態でフィールドに出す。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-029R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-029R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4672,
+        "code": "30-030C",
+        "image": "{\"6\": {\"alt\": \"30-030C\", \"title\": \"30-030C\", \"filename\": \"images/cards/full/30-030C_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "0",
+        "category_1": "FFTS",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Mini Fighter",
+        "type_en": "Backup",
+        "job_en": "Standard Unit",
+        "text_en": "When Mini Fighter enters the field, reveal the top 4 cards of your deck. Add 1 Fire or Wind Character among them to your hand and return the other cards to the bottom of your deck in any order.",
+        "name_ja": "ミニファイター",
+        "type_ja": "バックアップ",
+        "job_ja": "一般兵",
+        "text_ja": "ミニファイターがフィールドに出たとき、デッキのカードを上から4枚公開する。その中から火属性か風属性のキャラクターカード1枚を手札に加え、残りをデッキの1番下に好きな順番で置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-030C_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-030C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-030C_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-030C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4673,
+        "code": "30-031C",
+        "image": "{\"1\": {\"alt\": \"30-031C\", \"title\": \"30-031C\", \"filename\": \"images/cards/full/30-031C_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "C",
+        "cost": "1",
+        "power": "0",
+        "category_1": "XIII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Mog (XIII-2)",
+        "type_en": "Backup",
+        "job_en": "Moogle",
+        "text_en": "《1》《ダル》, put Mog (XIII-2) into the Break Zone: Remove the top card of your deck from the game. If it is a [[i]]Category XIII[[/]] card, you can cast it at any time you could normally cast it this turn.",
+        "name_ja": "モーグリ ［XIII-2］",
+        "type_ja": "バックアップ",
+        "job_ja": "モーグリ",
+        "text_ja": "《1》《ダル》、モーグリ ［XIII-2］をブレイクゾーンに置く：あなたのデッキの1番上のカードをゲームから除外する。それが【カテゴリ(XIII)】の場合、このターン、あなたはそれをキャストすることができる。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-031C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-031C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4674,
+        "code": "30-032L",
+        "image": "{\"6\": {\"alt\": \"30-032L\", \"title\": \"30-032L\", \"filename\": \"images/cards/full/30-032L_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "L",
+        "cost": "3",
+        "power": "8000",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Roca",
+        "type_en": "Forward",
+        "job_en": "Time Mage",
+        "text_en": "When an Earth Character enters your field, select 1 of the 3 following actions that you have not selected this turn.[[br]]\"Choose 1 dull Forward. Break it.\"[[br]]\"Choose up to 2 Characters. Dull them and Freeze them.\"[[br]]\"Choose 1 Character other than [[i]]Card Name Roca[[/]] in your Break Zone. Add it to your hand.\"",
+        "name_ja": "ロカ",
+        "type_ja": "フォワード",
+        "job_ja": "時魔道士",
+        "text_ja": "あなたのフィールドに土属性のキャラクター1体が出るたび、以下からこのターンに選択していない1つを選択する。[[br]]・ダル状態のフォワード1体を選ぶ。それをブレイクする。[[br]]・キャラクターを最大2体まで選ぶ。それらをダルにし、凍結させる。[[br]]・あなたのブレイクゾーンにある【カード名(ロカ)】以外のキャラクターカード1枚を選ぶ。それを手札に加える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-032L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-032L_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-032L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-032L_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4675,
+        "code": "30-033C",
+        "image": "{\"1\": {\"alt\": \"30-033C\", \"title\": \"30-033C\", \"filename\": \"images/cards/full/30-033C_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "C",
+        "cost": "6",
+        "power": "9000",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "1",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Roghza Ovis",
+        "type_en": "Forward",
+        "job_en": "King",
+        "text_en": "[[ex]]EX BURST[[/]][[b]] [[/]]When Roghza Ovis enters the field, you may search for 1 [[i]]Job Princess[[/]] and add it to your hand.[[br]]If you control a [[i]]Job Princess[[/]], Roghza Ovis gains +1000 power and Brave.",
+        "name_ja": "ログザ・オウィス",
+        "type_ja": "フォワード",
+        "job_ja": "王",
+        "text_ja": "[[ex]]EX BURST [[/]]ログザ・オウィスがフィールドに出たとき、【ジョブ(王女)】1枚をサーチし、手札に加えてもよい。[[br]]あなたが【ジョブ(王女)】をコントロールしている場合、ログザ・オウィスのパワーは+1000され、ブレイブを得る。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-033C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-033C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4676,
+        "code": "30-034L",
+        "image": "{\"1\": {\"alt\": \"30-034L\", \"title\": \"30-034L\", \"filename\": \"images/cards/full/30-034L_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "L",
+        "cost": "4",
+        "power": "8000",
+        "category_1": "VI",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Locke",
+        "type_en": "Forward",
+        "job_en": "Treasure Hunter",
+        "text_en": "If your opponent discards any number of cards due to your Summons or abilities, your opponent randomly discards that number of cards instead.[[br]]When Locke enters the field, your opponent discards 1 card.[[br]]At the end of each of your turns, choose 1 Character. If your opponent has no cards in their hand, Freeze it. Draw 1 card.",
+        "name_ja": "ロック",
+        "type_ja": "フォワード",
+        "job_ja": "トレジャーハンター",
+        "text_ja": "あなたの召喚獣やアビリティによって対戦相手が手札を捨てる場合、代わりに対戦相手は無作為に手札を同じ枚数捨てる。[[br]]ロックがフィールドに出たとき、対戦相手は手札を1枚捨てる。[[br]]あなたのターン終了時、キャラクター1体を選ぶ。対戦相手の手札が0枚の場合、それを凍結させる。カードを1枚引く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-034L_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-034L_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4677,
+        "code": "30-035C",
+        "image": "{\"1\": {\"alt\": \"30-035C\", \"title\": \"30-035C\", \"filename\": \"images/cards/full/30-035C_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "0",
+        "category_1": "MBM",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Viera",
+        "type_en": "Backup",
+        "job_en": "Standard Unit",
+        "text_en": "When Viera enters the field, reveal the top 4 cards of your deck. Add 1 Ice or Earth Character among them to your hand and return the other cards to the bottom of your deck in any order.",
+        "name_ja": "ヴィエラ族",
+        "type_ja": "バックアップ",
+        "job_ja": "一般兵",
+        "text_ja": "ヴィエラ族がフィールドに出たとき、デッキのカードを上から4枚公開する。その中から氷属性か土属性のキャラクターカード1枚を手札に加え、残りをデッキの1番下に好きな順番で置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-035C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-035C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4678,
+        "code": "30-036L",
+        "image": "{\"1\": {\"alt\": \"30-036L\", \"title\": \"30-036L\", \"filename\": \"images/cards/full/30-036L_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "L",
+        "cost": "5",
+        "power": "9000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Bismarck, Lord of the Mists",
+        "type_en": "Forward",
+        "job_en": "Primal",
+        "text_en": "When Bismarck, Lord of the Mists enters the field, choose 1 Character opponent controls. If your opponent controls 4 or more Characters, return it to its owner's hand.[[br]]When a Character is returned from the field to its owner's hand, draw 1 card. This effect will trigger only once per turn.[[br]][[s]]Breach Blast[[/]] 《S》《風》《風》《1》: Choose up to 2 Forwards. Deal them 9000 damage.",
+        "name_ja": "雲神ビスマルク",
+        "type_ja": "フォワード",
+        "job_ja": "蛮神",
+        "text_ja": "雲神ビスマルクがフィールドに出たとき、対戦相手のコントロールするキャラクター1体を選ぶ。対戦相手がキャラクターを4体以上コントロールしている場合、それを手札に戻す。[[br]]キャラクターがフィールドから手札に戻ったとき、カードを1枚引く。このアビリティは1ターンに1度しか発動しない。[[br]][[s]]バブルブロウ[[/]][[i]] [[/]]《S》《風》《風》《1》：フォワードを最大2体まで選ぶ。それらに9000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-036L_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-036L_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4679,
+        "code": "30-037H",
+        "image": "{\"1\": {\"alt\": \"30-037H\", \"title\": \"30-037H\", \"filename\": \"images/cards/full/30-037H_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "H",
+        "cost": "1",
+        "power": "4000",
+        "category_1": "VII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Aerith",
+        "type_en": "Forward",
+        "job_en": "Ancient",
+        "text_en": "When Aerith enters the field, during this turn, the cost required to cast your next [[i]]Category VII[[/]] Character can be paid with CP of any Element.[[br]]When Aerith is put from the field into the Break Zone, draw 1 card.",
+        "name_ja": "エアリス",
+        "type_ja": "フォワード",
+        "job_ja": "古代種",
+        "text_ja": "エアリスがフィールドに出たとき、このターン、あなたが次に【カテゴリ(VII)】のキャラクターカードをキャストするためのコストは好きな属性のCPで支払うことができる。[[br]]エアリスがフィールドからブレイクゾーンに置かれたとき、カードを1枚引く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-037H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-037H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4680,
+        "code": "30-038R",
+        "image": "{\"6\": {\"alt\": \"30-038R\", \"title\": \"30-038R\", \"filename\": \"images/cards/full/30-038R_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "R",
+        "cost": "2",
+        "power": "2000",
+        "category_1": "II",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Gordon",
+        "type_en": "Forward",
+        "job_en": "Prince",
+        "text_en": "When Gordon enters the field, choose up to 2 Characters. Activate them.[[br]]When 2 or more dull Characters you control are activated due to your Summons or abilities, choose up to 2 Forwards opponent controls. Deal them 2000 damage.",
+        "name_ja": "ゴードン",
+        "type_ja": "フォワード",
+        "job_ja": "王子",
+        "text_ja": "ゴードンがフィールドに出たとき、キャラクターを最大2体まで選ぶ。それらをアクティブにする。[[br]]あなたの召喚獣やアビリティによってあなたのコントロールするダル状態のキャラクターが2体以上アクティブになったとき、対戦相手のコントロールするフォワードを最大2体まで選ぶ。それらに2000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-038R_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-038R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-038R_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-038R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4681,
+        "code": "30-039C",
+        "image": "{\"1\": {\"alt\": \"30-039C\", \"title\": \"30-039C\", \"filename\": \"images/cards/full/30-039C_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "5000",
+        "category_1": "VII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Cissnei",
+        "type_en": "Forward",
+        "job_en": "Youth Coalition Member",
+        "text_en": "When Cissnei enters the field, choose 1 Forward you control. Place 1 Shuriken Counter on it and Cissnei.[[br]]《ダル》, remove 1 Shuriken Counter from a Character you control: Draw 1 card.",
+        "name_ja": "シスネ",
+        "type_ja": "フォワード",
+        "job_ja": "青年団",
+        "text_ja": "シスネがフィールドに出たとき、あなたのコントロールするフォワード1体を選ぶ。それとシスネに手裏剣カウンターを1つ置く。[[br]]《ダル》、キャラクター1体から手裏剣カウンターを1つ取り除く：カードを1枚引く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-039C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-039C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4682,
+        "code": "30-040C",
+        "image": "{\"1\": {\"alt\": \"30-040C\", \"title\": \"30-040C\", \"filename\": \"images/cards/full/30-040C_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "0",
+        "category_1": "Crystal Hunt",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Chocobo",
+        "type_en": "Backup",
+        "job_en": "Standard Unit",
+        "text_en": "When Chocobo enters the field, if a [[i]]Job Chocobo[[/]] or a [[i]]Card Name Chocobo[[/]] you controlled attacked this turn, draw 1 card.",
+        "name_ja": "チョコボ",
+        "type_ja": "バックアップ",
+        "job_ja": "一般兵",
+        "text_ja": "チョコボがフィールドに出たとき、このターン、あなたのコントロールする【ジョブ/カード名(チョコボ)】がアタックしていた場合、カードを1枚引く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-040C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-040C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4683,
+        "code": "30-041R",
+        "image": "{\"1\": {\"alt\": \"30-041R\", \"title\": \"30-041R\", \"filename\": \"images/cards/full/30-041R_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "R",
+        "cost": "4",
+        "power": "8000",
+        "category_1": "Crystal Hunt",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Fat Chocobo",
+        "type_en": "Forward",
+        "job_en": "Chocobo",
+        "text_en": "At the end of each of your turns, reveal the top 2 cards of your deck. Play up to 1 [[i]]Job Chocobo[[/]] or [[i]]Card Name Chocobo[[/]] among them onto the field and return the other cards to the bottom of your deck in any order.",
+        "name_ja": "デブチョコボ",
+        "type_ja": "フォワード",
+        "job_ja": "チョコボ",
+        "text_ja": "あなたのターン終了時、デッキのカードを上から2枚公開する。その中から【ジョブ/カード名(チョコボ)】を最大1枚までフィールドに出し、残りをデッキの1番下に好きな順番で置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-041R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-041R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4684,
+        "code": "30-042C",
+        "image": "{\"1\": {\"alt\": \"30-042C\", \"title\": \"30-042C\", \"filename\": \"images/cards/full/30-042C_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "0",
+        "category_1": "FFEX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "1",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Dryad",
+        "type_en": "Summon",
+        "job_en": "",
+        "text_en": "[[ex]]EX BURST[[/]] Your opponent selects 1 Forward of cost 5 or more they control. Put it into the Break Zone.",
+        "name_ja": "ドリュアス",
+        "type_ja": "召喚獣",
+        "job_ja": "",
+        "text_ja": "[[ex]]EX BURST [[/]]対戦相手は自分のコントロールするコスト5以上のフォワード1体を選択する。それをブレイクゾーンに置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-042C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-042C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4685,
+        "code": "30-043H",
+        "image": "{\"6\": {\"alt\": \"30-043H\", \"title\": \"30-043H\", \"filename\": \"images/cards/full/30-043H_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "H",
+        "cost": "5",
+        "power": "0",
+        "category_1": "II",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Hilda",
+        "type_en": "Backup",
+        "job_en": "Princess",
+        "text_en": "When Hilda enters the field, you may search for 1 [[i]]Job Rebel[[/]] Forward and add it to your hand.[[br]]《ダル》: Play 1 [[i]]Job Rebel[[/]] Forward of cost 4 or less from your hand onto the field. You can only use this ability during your turn and only once per turn.",
+        "name_ja": "ヒルダ",
+        "type_ja": "バックアップ",
+        "job_ja": "王女",
+        "text_ja": "ヒルダがフィールドに出たとき、【ジョブ(反乱軍)】のフォワード1枚をサーチし、手札に加えてもよい。[[br]]《ダル》：あなたの手札からコスト4以下の【ジョブ(反乱軍)】のフォワード1枚をフィールドに出す。このアビリティはあなたのターンにしか使えず、1ターンに1度しか使えない。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-043H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-043H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-043H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-043H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4686,
+        "code": "30-044L",
+        "image": "{\"6\": {\"alt\": \"30-044L\", \"title\": \"30-044L\", \"filename\": \"images/cards/full/30-044L_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "L",
+        "cost": "4",
+        "power": "4000",
+        "category_1": "XI",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Fickblix",
+        "type_en": "Forward",
+        "job_en": "Goblin",
+        "text_en": "When Fickblix enters the field, reveal the top 5 cards of your deck. Add up to 1 Forward and up to 1 Monster among them to your hand and return the other cards to the bottom of your deck in any order.[[br]]《1》, put Fickblix into the Break Zone: Choose 1 card in the Break Zone. Remove it from the game.",
+        "name_ja": "フィックブリクス",
+        "type_ja": "フォワード",
+        "job_ja": "ゴブリン",
+        "text_ja": "フィックブリクスがフィールドに出たとき、デッキのカードを上から5枚公開する。その中からフォワードを最大1枚までと、モンスターを最大1枚まで手札に加え、残りをデッキの1番下に好きな順番で置く。[[br]]《1》、フィックブリクスをブレイクゾーンに置く：ブレイクゾーンにあるカード1枚を選ぶ。それをゲームから除外する。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-044L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-044L_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-044L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-044L_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4687,
+        "code": "30-045R",
+        "image": "{\"6\": {\"alt\": \"30-045R\", \"title\": \"30-045R\", \"filename\": \"images/cards/full/30-045R_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "R",
+        "cost": "3",
+        "power": "0",
+        "category_1": "XI",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "1",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Verena",
+        "type_en": "Backup",
+        "job_en": "Empath",
+        "text_en": "[[ex]]EX BURST[[/]][[b]] [[/]]When Verena enters the field, you may search for 1 [[i]]Job Goblin[[/]] or [[i]]Card Name Goblin[[/]] and add it to your hand.",
+        "name_ja": "フェレーナ",
+        "type_ja": "バックアップ",
+        "job_ja": "共鳴者",
+        "text_ja": "[[ex]]EX BURST [[/]]フェレーナがフィールドに出たとき、【ジョブ/カード名(ゴブリン)】1枚をサーチし、手札に加えてもよい。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-045R_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-045R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-045R_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-045R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4688,
+        "code": "30-046C",
+        "image": "{\"1\": {\"alt\": \"30-046C\", \"title\": \"30-046C\", \"filename\": \"images/cards/full/30-046C_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "C",
+        "cost": "4",
+        "power": "9000",
+        "category_1": "PICTLOGICA &middot; II",
+        "category_2": "II",
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Firion",
+        "type_en": "Forward",
+        "job_en": "Warrior/Rebel",
+        "text_en": "When Firion attacks, select 1 of the 2 following actions.[[br]]\"Firion gains First Strike until the end of the turn.\"[[br]]\"Choose 1 Character you control. Activate it and Firion.\"",
+        "name_ja": "フリオニール",
+        "type_ja": "フォワード",
+        "job_ja": "戦士/反乱軍",
+        "text_ja": "フリオニールがアタックしたとき、以下から1つを選択する。[[br]]・ターン終了時までフリオニールは先制攻撃を得る。[[br]]・あなたのコントロールするキャラクター1体を選ぶ。それとフリオニールをアクティブにする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-046C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-046C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4689,
+        "code": "30-047H",
+        "image": "{\"1\": {\"alt\": \"30-047H\", \"title\": \"30-047H\", \"filename\": \"images/cards/full/30-047H_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "H",
+        "cost": "3",
+        "power": "7000",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Poppy",
+        "type_en": "Forward",
+        "job_en": "Couleurian Painter",
+        "text_en": "If you control 5 or more Wind Characters, Poppy gains Haste and \"When Poppy attacks, choose 1 Forward opponent controls. Deal it 8000 damage.\"[[br]]When Poppy deals damage to your opponent, draw 1 card.",
+        "name_ja": "ポネ",
+        "type_ja": "フォワード",
+        "job_ja": "クルーレの絵描き",
+        "text_ja": "あなたが風属性のキャラクターを5体以上コントロールしている場合、ポネはヘイストと「ポネがアタックしたとき、対戦相手のコントロールするフォワード1体を選ぶ。それに8000ダメージを与える。」を得る。[[br]]ポネが対戦相手にダメージを与えたとき、カードを1枚引く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-047H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-047H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4690,
+        "code": "30-048R",
+        "image": "{\"1\": {\"alt\": \"30-048R\", \"title\": \"30-048R\", \"filename\": \"images/cards/full/30-048R_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "R",
+        "cost": "2",
+        "power": "9000",
+        "category_1": "XIII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Malebranche",
+        "type_en": "Monster",
+        "job_en": "Cie'th",
+        "text_en": "Malebranche cannot be chosen by your opponent's abilities.[[br]]When a Forward with 《LB》 enters your opponent's field, Malebranche also becomes a Forward with 9000 power. (This effect does not end at the end of the turn.) This ability will not trigger if Malebranche is a Forward.",
+        "name_ja": "マレブランケ",
+        "type_ja": "モンスター",
+        "job_ja": "シ骸",
+        "text_ja": "マレブランケは対戦相手のアビリティによっては選ばれない。[[br]]対戦相手のフィールドに《LB》を持つフォワードが出たとき、マレブランケはパワー9000のフォワードとしても扱う(この効果はターン終了時に終わらない)。このアビリティはマレブランケがフォワードの場合には発動しない。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-048R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-048R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4691,
+        "code": "30-049C",
+        "image": "{\"1\": {\"alt\": \"30-049C\", \"title\": \"30-049C\", \"filename\": \"images/cards/full/30-049C_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "0",
+        "category_1": "VII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "1",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Yuffie",
+        "type_en": "Backup",
+        "job_en": "Ninja",
+        "text_en": "[[ex]]EX BURST[[/]][[b]] [[/]]When Yuffie enters the field, choose 1 Forward opponent controls. Deal it 5000 damage. If you control a [[i]]Category VII[[/]] Forward, also draw 1 card.",
+        "name_ja": "ユフィ",
+        "type_ja": "バックアップ",
+        "job_ja": "忍者",
+        "text_ja": "[[ex]]EX BURST [[/]]ユフィがフィールドに出たとき、対戦相手のコントロールするフォワード1体を選ぶ。それに5000ダメージを与える。あなたが【カテゴリ(VII)】のフォワードをコントロールしている場合、追加でカードを1枚引く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-049C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-049C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4692,
+        "code": "30-050C",
+        "image": "{\"1\": {\"alt\": \"30-050C\", \"title\": \"30-050C\", \"filename\": \"images/cards/full/30-050C_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "5000",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Lu'Cia",
+        "type_en": "Forward",
+        "job_en": "Dual Gunner",
+        "text_en": "《ダル》: Choose 1 Forward. Deal it 3000 damage.[[br]]《ダル》: Choose 1 Forward. If you have cast 3 or more cards this turn, deal it 7000 damage. You can only use this ability once per turn.",
+        "name_ja": "ル・シア",
+        "type_ja": "フォワード",
+        "job_ja": "ダブルガンナー",
+        "text_ja": "《ダル》：フォワード1体を選ぶ。それに3000ダメージを与える。[[br]]《ダル》：フォワード1体を選ぶ。このターン、あなたがカードを3枚以上キャストしている場合、それに7000ダメージを与える。このアビリティは1ターンに1度しか使えない。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-050C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-050C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4693,
+        "code": "30-051C",
+        "image": "{\"1\": {\"alt\": \"30-051C\", \"title\": \"30-051C\", \"filename\": \"images/cards/full/30-051C_eg.jpg\"}}",
+        "element": [
+            "風"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "0",
+        "category_1": "VII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Red XIII",
+        "type_en": "Backup",
+        "job_en": "Warrior",
+        "text_en": "When Red XIII enters the field, choose 1 [[i]]Category VII[[/]] Forward. It gains Haste until the end of the turn.[[br]]《ダル》, put Red XIII into the Break Zone: Choose 1 [[i]]Category VII[[/]] Forward. It gains +2000 power until the end of the turn.",
+        "name_ja": "レッドXIII",
+        "type_ja": "バックアップ",
+        "job_ja": "戦士",
+        "text_ja": "レッドXIIIがフィールドに出たとき、【カテゴリ(VII)】のフォワード1体を選ぶ。ターン終了時までそれにヘイストを与える。[[br]]《ダル》、レッドXIIIをブレイクゾーンに置く：【カテゴリ(VII)】のフォワード1体を選ぶ。ターン終了時までそれのパワーを+2000する。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-051C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-051C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4694,
+        "code": "30-052R",
+        "image": "{\"1\": {\"alt\": \"30-052R\", \"title\": \"30-052R\", \"filename\": \"images/cards/full/30-052R_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "R",
+        "cost": "2",
+        "power": "5000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Ardbert",
+        "type_en": "Forward",
+        "job_en": "Warrior of Darkness",
+        "text_en": "If 10 or more cards you own are removed from the game, Ardbert gains +4000 power.[[br]]《C》: Remove all the cards in each player's Break Zone from the game.",
+        "name_ja": "アルバート",
+        "type_ja": "フォワード",
+        "job_ja": "闇の戦士",
+        "text_ja": "ゲームから除外されているあなたのカードが10枚以上ある場合、アルバートのパワーは+4000される。[[br]]《C》：すべてのプレイヤーのブレイクゾーンにあるすべてのカードをゲームから除外する。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-052R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-052R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4695,
+        "code": "30-053H",
+        "image": "{\"1\": {\"alt\": \"30-053H\", \"title\": \"30-053H\", \"filename\": \"images/cards/full/30-053H_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "H",
+        "cost": "1",
+        "power": "0",
+        "category_1": "I",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Warrior of Light",
+        "type_en": "Backup",
+        "job_en": "Warrior of Light",
+        "text_en": "When Warrior of Light enters the field, you may pay 《土》《土》. When you do so, choose 1 Dark Forward. Break it.[[br]][[s]]Break[[/]] 《S》《土》《ダル》: Choose 1 Forward. Break it.",
+        "name_ja": "ウォーリアオブライト",
+        "type_ja": "バックアップ",
+        "job_ja": "光の戦士",
+        "text_ja": "ウォーリアオブライトがフィールドに出たとき、あなたは《土》《土》を支払ってもよい。そうしたとき、闇属性のフォワード1体を選ぶ。それをブレイクする。[[br]][[s]]ブレイク[[/]] 《S》《土》《ダル》：フォワード1体を選ぶ。それをブレイクする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-053H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-053H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4696,
+        "code": "30-054C",
+        "image": "{\"6\": {\"alt\": \"30-054C\", \"title\": \"30-054C\", \"filename\": \"images/cards/full/30-054C_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "5000",
+        "category_1": "X",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "1",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Yenke",
+        "type_en": "Forward",
+        "job_en": "Ronso",
+        "text_en": "[[ex]]EX BURST[[/]][[b]] [[/]]When Yenke enters the field, you may search for 1 [[i]]Card Name Kimahri[[/]] or [[i]]Card Name Biran[[/]] and add it to your hand.[[br]]If you control a Forward of power 9000 or more other than Yenke, Yenke gains +2000 power.",
+        "name_ja": "エンケ",
+        "type_ja": "フォワード",
+        "job_ja": "ロンゾ族",
+        "text_ja": "[[ex]]EX BURST[[/]] エンケがフィールドに出たとき、【カード名(キマリ)】か【カード名(ビラン)】1枚をサーチし、手札に加えてもよい。[[br]]あなたがエンケ以外のパワー9000以上のフォワードをコントロールしている場合、エンケのパワーは+2000される。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-054C_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-054C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-054C_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-054C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4697,
+        "code": "30-055R",
+        "image": "{\"1\": {\"alt\": \"30-055R\", \"title\": \"30-055R\", \"filename\": \"images/cards/full/30-055R_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "R",
+        "cost": "4",
+        "power": "9000",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Oberon Heindler",
+        "type_en": "Forward",
+        "job_en": "King",
+        "text_en": "Brave[[br]]The [[i]]Category FFBE[[/]] Forwards other than Oberon Heindler you control gain +1000 power and Brave.[[br]]If Oberon Heindler is dealt damage by your opponent's abilities, the damage becomes 0 instead.",
+        "name_ja": "オベロン・ハインドラ",
+        "type_ja": "フォワード",
+        "job_ja": "王",
+        "text_ja": "ブレイブ[[br]]あなたのコントロールするオベロン・ハインドラ以外の【カテゴリ(FFBE)】のフォワードのパワーを+1000し、ブレイブを与える。[[br]]オベロン・ハインドラに対戦相手のアビリティからダメージが与えられる場合、代わりにそのダメージは0になる。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-055R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-055R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4698,
+        "code": "30-056C",
+        "image": "{\"1\": {\"alt\": \"30-056C\", \"title\": \"30-056C\", \"filename\": \"images/cards/full/30-056C_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "0",
+        "category_1": "MBM",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Garif",
+        "type_en": "Backup",
+        "job_en": "Standard Unit",
+        "text_en": "When Garif enters the field, reveal the top 4 cards of your deck. Add 1 Wind or Lightning Character among them to your hand and return the other cards to the bottom of your deck in any order.",
+        "name_ja": "ガリフ族",
+        "type_ja": "バックアップ",
+        "job_ja": "一般兵",
+        "text_ja": "ガリフ族がフィールドに出たとき、デッキのカードを上から4枚公開する。その中から風属性か雷属性のキャラクターカード1枚を手札に加え、残りをデッキの1番下に好きな順番で置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-056C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-056C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4699,
+        "code": "30-057H",
+        "image": "{\"6\": {\"alt\": \"30-057H\", \"title\": \"30-057H\", \"filename\": \"images/cards/full/30-057H_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "H",
+        "cost": "4",
+        "power": "9000",
+        "category_1": "X",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Kimahri",
+        "type_en": "Forward",
+        "job_en": "Guardian/Ronso",
+        "text_en": "The cost required to cast Kimahri is reduced by 2 for each [[i]]Job Ronso[[/]] Forward you control.[[br]]Put Kimahri into the Break Zone: Choose 1 [[i]]Category X[[/]] Forward. During this turn, if it is dealt damage, the damage becomes 0 instead.",
+        "name_ja": "キマリ",
+        "type_ja": "フォワード",
+        "job_ja": "ガード/ロンゾ族",
+        "text_ja": "キマリをキャストするためのコストはあなたのコントロールする【ジョブ(ロンゾ族)】のフォワード1体につき、2減る。[[br]]キマリをブレイクゾーンに置く：【カテゴリ(X)】のフォワード1体を選ぶ。このターン、それにダメージが与えられる場合、代わりにそのダメージは0になる。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-057H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-057H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-057H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-057H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4700,
+        "code": "30-058C",
+        "image": "{\"6\": {\"alt\": \"30-058C\", \"title\": \"30-058C\", \"filename\": \"images/cards/full/30-058C_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "0",
+        "category_1": "FFTS",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Gladiator",
+        "type_en": "Backup",
+        "job_en": "Standard Unit",
+        "text_en": "《土》《ダル》, put Gladiator into the Break Zone: Choose 1 Forward. If it blocked a Forward this turn, break it.",
+        "name_ja": "グラディエーター",
+        "type_ja": "バックアップ",
+        "job_ja": "一般兵",
+        "text_ja": "《土》《ダル》、グラディエーターをブレイクゾーンに置く：フォワード1体を選ぶ。このターン、それがフォワードをブロックしていた場合、それをブレイクする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-058C_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-058C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-058C_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-058C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4701,
+        "code": "30-059L",
+        "image": "{\"6\": {\"alt\": \"30-059L\", \"title\": \"30-059L\", \"filename\": \"images/cards/full/30-059L_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "L",
+        "cost": "7",
+        "power": "10000",
+        "category_1": "X",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Sin",
+        "type_en": "Forward",
+        "job_en": "Sin",
+        "text_en": "When Sin enters the field due to your cast, if you control 5 or more Backups, reveal the top 10 cards of your deck. Play up to 5 Monsters of cost 5 or less among them onto the field. Then shuffle the other cards and return them to the bottom of your deck.",
+        "name_ja": "シン",
+        "type_ja": "フォワード",
+        "job_ja": "シン",
+        "text_ja": "シンがキャストによってフィールドに出たとき、あなたがバックアップを5体以上コントロールしている場合、デッキのカードを上から10枚公開する。その中からコスト5以下のモンスターを最大5枚までフィールドに出す。その後、残りをシャッフルしデッキの1番下に置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-059L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-059L_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-059L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-059L_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4702,
+        "code": "30-060H",
+        "image": "{\"6\": {\"alt\": \"30-060H\", \"title\": \"30-060H\", \"filename\": \"images/cards/full/30-060H_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "H",
+        "cost": "2",
+        "power": "5000",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Daisy",
+        "type_en": "Forward",
+        "job_en": "Actress of Wohlstok",
+        "text_en": "If a [[i]]Category FFBE[[/]] Forward you control other than Daisy is dealt damage, the damage is dealt to Daisy instead.[[br]]When Daisy is dealt 7000 damage or more by your opponent's Summons or abilities, draw 2 cards.",
+        "name_ja": "デイジー",
+        "type_ja": "フォワード",
+        "job_ja": "ウォルストークの女優",
+        "text_ja": "あなたのコントロールするデイジー以外の【カテゴリ(FFBE)】のフォワードにダメージが与えられる場合、代わりにそのダメージはデイジーに与えられる。[[br]]デイジーに対戦相手の召喚獣やアビリティから7000以上のダメージが与えられたとき、カードを2枚引く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-060H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-060H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-060H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-060H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4703,
+        "code": "30-061C",
+        "image": "{\"1\": {\"alt\": \"30-061C\", \"title\": \"30-061C\", \"filename\": \"images/cards/full/30-061C_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "8000",
+        "category_1": "VII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Tifa",
+        "type_en": "Forward",
+        "job_en": "AVALANCHE Operative",
+        "text_en": "You can only pay with CP produced by Backups to cast Tifa.[[br]]Brave[[br]]When Tifa or an Earth Character enters your field, Tifa gains +1000 power until the end of the turn.",
+        "name_ja": "ティファ",
+        "type_ja": "フォワード",
+        "job_ja": "アバランチ",
+        "text_ja": "ティファをキャストするためのコストはフィールドにあるバックアップから生み出されるCPでしか支払えない。[[br]]ブレイブ[[br]]あなたのフィールドにティファか土属性のキャラクター1体が出るたび、ターン終了時までティファのパワーを+1000する。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-061C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-061C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4704,
+        "code": "30-062C",
+        "image": "{\"1\": {\"alt\": \"30-062C\", \"title\": \"30-062C\", \"filename\": \"images/cards/full/30-062C_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "0",
+        "category_1": "VII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Biggs",
+        "type_en": "Backup",
+        "job_en": "AVALANCHE Operative",
+        "text_en": "When Biggs enters the field, you may remove 2 [[i]]Job AVALANCHE Operative[[/]] in your Break Zone from the game. When you do so, choose 1 Forward. Break it.",
+        "name_ja": "ビッグス",
+        "type_ja": "バックアップ",
+        "job_ja": "アバランチ",
+        "text_ja": "ビッグスがフィールドに出たとき、あなたのブレイクゾーンにある【ジョブ(アバランチ)】2枚をゲームから除外してもよい。そうしたとき、フォワード1体を選ぶ。それをブレイクする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-062C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-062C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4705,
+        "code": "30-063C",
+        "image": "{\"6\": {\"alt\": \"30-063C\", \"title\": \"30-063C\", \"filename\": \"images/cards/full/30-063C_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "C",
+        "cost": "4",
+        "power": "6000",
+        "category_1": "X",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Biran",
+        "type_en": "Forward",
+        "job_en": "Ronso",
+        "text_en": "If you control a Forward of power 9000 or more other than Biran, Biran gains +2000 power.[[br]]When Biran or a Forward of power 9000 or more enters your field, choose 1 dull Forward opponent controls. Break it.",
+        "name_ja": "ビラン",
+        "type_ja": "フォワード",
+        "job_ja": "ロンゾ族",
+        "text_ja": "あなたがビラン以外のパワー9000以上のフォワードをコントロールしている場合、ビランのパワーは+2000される。[[br]]あなたのフィールドにビランかパワー9000以上のフォワード1体が出るたび、対戦相手のコントロールするダル状態のフォワード1体を選ぶ。それをブレイクする。[[br]]",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-063C_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-063C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-063C_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-063C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4706,
+        "code": "30-064C",
+        "image": "{\"1\": {\"alt\": \"30-064C\", \"title\": \"30-064C\", \"filename\": \"images/cards/full/30-064C_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "C",
+        "cost": "1",
+        "power": "0",
+        "category_1": "FFEX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Fenrir",
+        "type_en": "Summon",
+        "job_en": "",
+        "text_en": "Reveal the top 4 cards of your deck. Add 1 Character among them to your hand and return the other cards to the bottom of your deck in any order.",
+        "name_ja": "フェンリル",
+        "type_ja": "召喚獣",
+        "job_ja": "",
+        "text_ja": "デッキのカードを上から4枚公開する。その中からキャラクターカード1枚を手札に加え、残りをデッキの1番下に好きな順番で置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-064C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-064C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4707,
+        "code": "30-065C",
+        "image": "{\"1\": {\"alt\": \"30-065C\", \"title\": \"30-065C\", \"filename\": \"images/cards/full/30-065C_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "0",
+        "category_1": "FFT",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Marcel",
+        "type_en": "Backup",
+        "job_en": "Archbishop",
+        "text_en": "《ダル》, put Marcel into the Break Zone: Choose 1 [[i]]Category FFT[[/]] Forward of cost 5 or less in your Break Zone. Play it onto the field. You can only use this ability during your turn.",
+        "name_ja": "フューネラル",
+        "type_ja": "バックアップ",
+        "job_ja": "教皇",
+        "text_ja": "《ダル》、フューネラルをブレイクゾーンに置く：あなたのブレイクゾーンにあるコスト5以下の【カテゴリ(FFT)】のフォワード1枚を選ぶ。それをフィールドに出す。このアビリティはあなたのターンにしか使えない。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-065C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-065C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4708,
+        "code": "30-066R",
+        "image": "{\"1\": {\"alt\": \"30-066R\", \"title\": \"30-066R\", \"filename\": \"images/cards/full/30-066R_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "R",
+        "cost": "2",
+        "power": "9000",
+        "category_1": "XIII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Proto-behemoth",
+        "type_en": "Monster",
+        "job_en": "Behemoth (XIII)",
+        "text_en": "If you control 4 or more Backups, Proto-behemoth also becomes a Forward with 9000 power. [[br]]Brave[[br]]If Proto-behemoth is dealt damage less than Proto-behemoth's power, the damage becomes 0 instead.",
+        "name_ja": "ベヒーモス零式",
+        "type_ja": "モンスター",
+        "job_ja": "ベヒーモス型軍用獣",
+        "text_ja": "あなたがバックアップを4体以上コントロールしている場合、ベヒーモス零式はパワー9000のフォワードとしても扱う。[[br]]ブレイブ[[br]]ベヒーモス零式に自身のパワー未満のダメージが与えられる場合、代わりにそのダメージは0になる。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-066R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-066R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4709,
+        "code": "30-067R",
+        "image": "{\"1\": {\"alt\": \"30-067R\", \"title\": \"30-067R\", \"filename\": \"images/cards/full/30-067R_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "R",
+        "cost": "3",
+        "power": "0",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Rinora",
+        "type_en": "Backup",
+        "job_en": "Train Conductor",
+        "text_en": "When Rinora enters the field, you may search for 1 [[i]]Category FFBE[[/]] Forward and add it to your hand.",
+        "name_ja": "リノラ",
+        "type_ja": "バックアップ",
+        "job_ja": "車掌",
+        "text_ja": "リノラがフィールドに出たとき、【カテゴリ(FFBE)】のフォワード1枚をサーチし、手札に加えてもよい。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-067R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-067R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4710,
+        "code": "30-068L",
+        "image": "{\"6\": {\"alt\": \"30-068L\", \"title\": \"30-068L\", \"filename\": \"images/cards/full/30-068L_eg.jpg\"}}",
+        "element": [
+            "土"
+        ],
+        "rarity": "L",
+        "cost": "8",
+        "power": "9000",
+        "category_1": "X",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Rikku",
+        "type_en": "Forward",
+        "job_en": "Al Bhed/Guardian",
+        "text_en": "The cost required to cast Rikku is reduced by 2 for each [[i]]Category X[[/]] Forward you control.[[br]]The power of the [[i]]Category X[[/]] Forwards you control cannot be decreased by your opponent's Summons or abilities.[[br]]When Rikku is put from the field into the Break Zone, choose 1 [[i]]Category X[[/]] card other than [[i]]Card Name Rikku[[/]] in your Break Zone. Add it to your hand.",
+        "name_ja": "リュック",
+        "type_ja": "フォワード",
+        "job_ja": "アルベド族/ガード",
+        "text_ja": "リュックをキャストするためのコストはあなたのコントロールする【カテゴリ(X)】のフォワード1体につき、2減る。[[br]]あなたのコントロールする【カテゴリ(X)】のフォワードのパワーは対戦相手の召喚獣やアビリティによっては－されない。[[br]]リュックがフィールドからブレイクゾーンに置かれたとき、あなたのブレイクゾーンにある【カード名(リュック)】以外の【カテゴリ(X)】のカード1枚を選ぶ。それを手札に加える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-068L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-068L_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-068L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-068L_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4711,
+        "code": "30-069H",
+        "image": "{\"6\": {\"alt\": \"30-069H\", \"title\": \"30-069H\", \"filename\": \"images/cards/full/30-069H_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "H",
+        "cost": "1",
+        "power": "0",
+        "category_1": "III",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Alus",
+        "type_en": "Backup",
+        "job_en": "Prince",
+        "text_en": "《1》《ダル》, return Alus to its owner's hand: Choose 1 Forward. Dull it.",
+        "name_ja": "アルス",
+        "type_ja": "バックアップ",
+        "job_ja": "王子",
+        "text_ja": "《1》《ダル》、アルスを手札に戻す：フォワード1体を選ぶ。それをダルにする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-069H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-069H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-069H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-069H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4712,
+        "code": "30-070R",
+        "image": "{\"6\": {\"alt\": \"30-070R\", \"title\": \"30-070R\", \"filename\": \"images/cards/full/30-070R_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "R",
+        "cost": "2",
+        "power": "3000",
+        "category_1": "XI",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Aldo",
+        "type_en": "Forward",
+        "job_en": "Leader of the Tenshodo",
+        "text_en": "The cost required to cast Aldo is reduced by 1 for each [[i]]Category XI[[/]] Forward you control.[[br]]Back Attack[[br]]When Aldo deals damage to a Forward, break it.",
+        "name_ja": "アルド",
+        "type_ja": "フォワード",
+        "job_ja": "天晶堂のリーダー",
+        "text_ja": "アルドをキャストするためのコストはあなたのコントロールする【カテゴリ(XI)】のフォワード1体につき、1減る。[[br]]バックアタック[[br]]アルドがフォワードにダメージを与えたとき、それをブレイクする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-070R_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-070R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-070R_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-070R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4713,
+        "code": "30-071C",
+        "image": "{\"1\": {\"alt\": \"30-071C\", \"title\": \"30-071C\", \"filename\": \"images/cards/full/30-071C_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "5000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Artoirel",
+        "type_en": "Forward",
+        "job_en": "Knight",
+        "text_en": "When Artoirel enters the field, choose 1 [[i]]Job Knight[[/]] Forward. Until the end of the turn, it gains +2000 power and Haste.",
+        "name_ja": "アルトアレール",
+        "type_ja": "フォワード",
+        "job_ja": "騎士",
+        "text_ja": "アルトアレールがフィールドに出たとき、【ジョブ(騎士)】のフォワード1体を選ぶ。ターン終了時までそれのパワーを+2000し、ヘイストを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-071C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-071C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4714,
+        "code": "30-072C",
+        "image": "{\"1\": {\"alt\": \"30-072C\", \"title\": \"30-072C\", \"filename\": \"images/cards/full/30-072C_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "C",
+        "cost": "1",
+        "power": "0",
+        "category_1": "FFL",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "1",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Ixion",
+        "type_en": "Summon",
+        "job_en": "",
+        "text_en": "[[ex]]EX BURST[[/]] Choose 1 Forward. It loses 3000 power until the end of the turn. Draw 1 card.",
+        "name_ja": "イクシオン",
+        "type_ja": "召喚獣",
+        "job_ja": "",
+        "text_ja": "[[ex]]EX BURST[[/]] フォワード1体を選ぶ。ターン終了時までそれのパワーを－3000する。カードを1枚引く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-072C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-072C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4715,
+        "code": "30-073C",
+        "image": "{\"6\": {\"alt\": \"30-073C\", \"title\": \"30-073C\", \"filename\": \"images/cards/full/30-073C_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "0",
+        "category_1": "FFTS",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Dancer",
+        "type_en": "Backup",
+        "job_en": "Standard Unit",
+        "text_en": "When Dancer enters the field, choose 1 [[i]]Job Dancer[[/]] Forward or [[i]]Card Name Dancer[[/]] Forward in your Break Zone. Add it to your hand.[[br]]《ダル》, put Dancer into the Break Zone: Choose 1 Forward. Deal it 1000 damage.",
+        "name_ja": "踊り子",
+        "type_ja": "バックアップ",
+        "job_ja": "一般兵",
+        "text_ja": "踊り子がフィールドに出たとき、あなたのブレイクゾーンにある【ジョブ/カード名(踊り子)】のフォワード1枚を選ぶ。それを手札に加える。[[br]]《ダル》、踊り子をブレイクゾーンに置く：フォワード1体を選ぶ。それに1000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-073C_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-073C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-073C_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-073C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4716,
+        "code": "30-074C",
+        "image": "{\"1\": {\"alt\": \"30-074C\", \"title\": \"30-074C\", \"filename\": \"images/cards/full/30-074C_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "5000",
+        "category_1": "I",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Garland",
+        "type_en": "Forward",
+        "job_en": "Knight",
+        "text_en": "When Garland enters the field, look at the top 5 cards of your deck. Put 1 card among them into the Break Zone and return the other cards to the bottom of your deck in any order. If the card put into the Break Zone is a [[i]]Job Princess[[/]], draw 1 card.",
+        "name_ja": "ガーランド",
+        "type_ja": "フォワード",
+        "job_ja": "騎士",
+        "text_ja": "ガーランドがフィールドに出たとき、あなたのデッキのカードを上から5枚見る。その中から1枚をブレイクゾーンに置き、残りをデッキの1番下に好きな順番で置く。ブレイクゾーンに置かれたカードが【ジョブ(王女)】の場合、カードを1枚引く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-074C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-074C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4717,
+        "code": "30-075C",
+        "image": "{\"1\": {\"alt\": \"30-075C\", \"title\": \"30-075C\", \"filename\": \"images/cards/full/30-075C_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "0",
+        "category_1": "PICTLOGICA &middot; XIII",
+        "category_2": "XIII",
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Caius",
+        "type_en": "Backup",
+        "job_en": "Guardian of the Seeress",
+        "text_en": "《2》《ダル》, put Caius into the Break Zone: Play 1 Forward of cost 4 or less from your hand onto the field. You can only use this ability during your turn.",
+        "name_ja": "カイアス",
+        "type_ja": "バックアップ",
+        "job_ja": "守護者",
+        "text_ja": "《2》《ダル》、カイアスをブレイクゾーンに置く：あなたの手札からコスト4以下のフォワード1枚をフィールドに出す。このアビリティはあなたのターンにしか使えない。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-075C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-075C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4718,
+        "code": "30-076L",
+        "image": "{\"1\": {\"alt\": \"30-076L\", \"title\": \"30-076L\", \"filename\": \"images/cards/full/30-076L_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "L",
+        "cost": "4",
+        "power": "9000",
+        "category_1": "VII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Cloud",
+        "type_en": "Forward",
+        "job_en": "Rider",
+        "text_en": "When Cloud enters the field, Cloud gains \"Cloud cannot be broken.\" until the end of your opponent's turn.[[br]]At the beginning of Main Phase 1 during each of your turns, you may play 1 Character of cost 3 or less from your hand onto the field.[[br]][[s]]Punisher Mode[[/]] 《S》: Choose 1 of your opponent's abilities that is choosing Cloud. Cancel its effect. Cloud deals your opponent 1 point of damage.",
+        "name_ja": "クラウド",
+        "type_ja": "フォワード",
+        "job_ja": "ライダー",
+        "text_ja": "クラウドがフィールドに出たとき、対戦相手のターン終了時までクラウドは「クラウドはブレイクされない。」を得る。[[br]]あなたの第1メインフェイズ開始時、あなたの手札からコスト3以下のキャラクターカード1枚をフィールドに出してもよい。[[br]][[s]]ブレイブモード[[/]] 《S》：クラウドを選んでいる対戦相手のアビリティ1つを選ぶ。それの効果を無効にする。クラウドは対戦相手に1点のダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-076L_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-076L_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4719,
+        "code": "30-077R",
+        "image": "{\"1\": {\"alt\": \"30-077R\", \"title\": \"30-077R\", \"filename\": \"images/cards/full/30-077R_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "R",
+        "cost": "1",
+        "power": "8000",
+        "category_1": "VII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Zack",
+        "type_en": "Forward",
+        "job_en": "SOLDIER",
+        "text_en": "When Zack enters the field, if you don't control a [[i]]Job SOLDIER[[/]] other than Zack, you pay 《3》 or put Zack into the Break Zone.[[br]]When Zack enters the field, choose 1 Forward. Deal it 4000 damage.",
+        "name_ja": "ザックス",
+        "type_ja": "フォワード",
+        "job_ja": "ソルジャー",
+        "text_ja": "ザックスがフィールドに出たとき、あなたがザックス以外の【ジョブ(ソルジャー)】をコントロールしていない場合、あなたは《3》を支払わない限り、ザックスをブレイクゾーンに置く。[[br]]ザックスがフィールドに出たとき、フォワード1体を選ぶ。それに4000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-077R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-077R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4720,
+        "code": "30-078C",
+        "image": "{\"1\": {\"alt\": \"30-078C\", \"title\": \"30-078C\", \"filename\": \"images/cards/full/30-078C_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "0",
+        "category_1": "MBM",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Seeq",
+        "type_en": "Backup",
+        "job_en": "Standard Unit",
+        "text_en": "When Seeq enters the field, reveal the top 4 cards of your deck. Add 1 Earth or Water Character among them to your hand and return the other cards to the bottom of your deck in any order.",
+        "name_ja": "シーク族",
+        "type_ja": "バックアップ",
+        "job_ja": "一般兵",
+        "text_ja": "シーク族がフィールドに出たとき、デッキのカードを上から4枚公開する。その中から土属性か水属性のキャラクターカード1枚を手札に加え、残りをデッキの1番下に好きな順番で置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-078C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-078C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4721,
+        "code": "30-079C",
+        "image": "{\"1\": {\"alt\": \"30-079C\", \"title\": \"30-079C\", \"filename\": \"images/cards/full/30-079C_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "C",
+        "cost": "5",
+        "power": "0",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Cid Garlond",
+        "type_en": "Backup",
+        "job_en": "Member of the Garlond Ironworks",
+        "text_en": "When Cid Garlond enters the field, reveal the top 5 cards of your deck. Add up to 1 Lightning card and up to 1 Multi-Element card among them to your hand and return the other cards to the bottom of your deck in any order.",
+        "name_ja": "シド・ガーロンド",
+        "type_ja": "バックアップ",
+        "job_ja": "ガーロンド・アイアンワークス",
+        "text_ja": "シド・ガーロンドがフィールドに出たとき、デッキのカードを上から5枚公開する。その中から雷属性のカードを最大1枚までと、多属性のカードを最大1枚まで手札に加え、残りをデッキの1番下に好きな順番で置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-079C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-079C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4722,
+        "code": "30-080L",
+        "image": "{\"2\": {\"alt\": \"30-080L\", \"title\": \"30-080L\", \"filename\": \"images/cards/full/30-080L_eg.jpg\"}, \"3\": {\"alt\": \"30-080L\", \"title\": \"30-080L\", \"filename\": \"images/cards/full/30-080L_eg_2.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "L",
+        "cost": "8",
+        "power": "9000",
+        "category_1": "XI",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Shantotto",
+        "type_en": "Forward",
+        "job_en": "Mage",
+        "text_en": "The cost required to cast Shantotto is reduced by 1 for each Lightning Character you control.[[br]]When Shantotto enters the field, deal 1000 damage for each Lightning Character you control to all the Forwards other than Shantotto.[[br]]When Shantotto attacks, reveal the top card of your deck. If it is a Lightning card, add it to your hand.",
+        "name_ja": "シャントット",
+        "type_ja": "フォワード",
+        "job_ja": "魔道士",
+        "text_ja": "シャントットをキャストするためのコストはあなたのコントロールする雷属性のキャラクター1体につき、1減る。[[br]]シャントットがフィールドに出たとき、シャントット以外のすべてのフォワードにあなたのコントロールする雷属性のキャラクター1体につき、1000ダメージを与える。[[br]]シャントットがアタックしたとき、あなたのデッキの1番上のカードを公開する。それが雷属性の場合、それを手札に加える。[[br]]",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-080L_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-080L_eg_2.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-080L_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-080L_eg_2.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4723,
+        "code": "30-081R",
+        "image": "{\"1\": {\"alt\": \"30-081R\", \"title\": \"30-081R\", \"filename\": \"images/cards/full/30-081R_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "R",
+        "cost": "2",
+        "power": "5000",
+        "category_1": "XIII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Don Tonberry",
+        "type_en": "Monster",
+        "job_en": "Tonberry",
+        "text_en": "If Don Tonberry has received 20000 damage or more, put Don Tonberry into the Break Zone.[[br]]《0》: Until the end of the turn, Don Tonberry also becomes a Forward with 5000 power. You can only use this ability once per turn.[[br]][[i]]Damage 5 --[[/]] Don Tonberry cannot be broken.",
+        "name_ja": "ドン・トンベリ",
+        "type_ja": "モンスター",
+        "job_ja": "トンベリ",
+        "text_ja": "ドン・トンベリに20000以上のダメージが与えられている場合、ドン・トンベリをブレイクゾーンに置く。[[br]]《0》：ターン終了時までドン・トンベリはパワー5000のフォワードとしても扱う。このアビリティは1ターンに1度しか使えない。[[br]][[i]]Damage 5 --[[/]] ドン・トンベリはブレイクされない。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-081R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-081R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4724,
+        "code": "30-082H",
+        "image": "{\"1\": {\"alt\": \"30-082H\", \"title\": \"30-082H\", \"filename\": \"images/cards/full/30-082H_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "H",
+        "cost": "4",
+        "power": "8000",
+        "category_1": "FFL",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Barbara",
+        "type_en": "Forward",
+        "job_en": "Dragoon",
+        "text_en": "When Barbara enters the field, reveal the top card of your deck. If it is a [[i]]Job Dragoon[[/]] or a [[i]]Card Name Dragoon[[/]], you may play it onto the field.[[br]]When a [[i]]Job Dragoon [[/]]Forward or a [[i]]Card Name Dragoon[[/]] Forward other than Barbara enters your field, until the end of the turn, it gains +2000 power and Haste.",
+        "name_ja": "バルバラ",
+        "type_ja": "フォワード",
+        "job_ja": "竜騎士",
+        "text_ja": "バルバラがフィールドに出たとき、あなたのデッキの1番上のカードを公開する。それが【ジョブ/カード名(竜騎士)】の場合、それをフィールドに出してもよい。[[br]]あなたのフィールドにバルバラ以外の【ジョブ/カード名(竜騎士)】のフォワード1体が出るたび、ターン終了時までそれのパワーを+2000し、ヘイストを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-082H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-082H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4725,
+        "code": "30-083H",
+        "image": "{\"1\": {\"alt\": \"30-083H\", \"title\": \"30-083H\", \"filename\": \"images/cards/full/30-083H_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "H",
+        "cost": "5",
+        "power": "9000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Ravana, Savior of the Gnath",
+        "type_en": "Forward",
+        "job_en": "Primal",
+        "text_en": "First Strike[[br]]Ravana, Savior of the Gnath can attack 4 times in the same turn.[[br]]Ravana, Savior of the Gnath cannot be chosen by EX Bursts.[[br]]When a card with EX Burst is put into your opponent's Damage Zone or a Character is put from the field into the Break Zone, activate Ravana, Savior of the Gnath.",
+        "name_ja": "武神ラーヴァナ",
+        "type_ja": "フォワード",
+        "job_ja": "蛮神",
+        "text_ja": "先制攻撃[[br]]武神ラーヴァナは1ターンに4回アタックできる。[[br]]武神ラーヴァナはEXバーストによっては選ばれない。[[br]]EXバーストを持つカードが対戦相手のダメージゾーンに置かれるかキャラクター1体がフィールドからブレイクゾーンに置かれるたび、武神ラーヴァナをアクティブにする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-083H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-083H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4726,
+        "code": "30-084C",
+        "image": "{\"1\": {\"alt\": \"30-084C\", \"title\": \"30-084C\", \"filename\": \"images/cards/full/30-084C_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "C",
+        "cost": "5",
+        "power": "8000",
+        "category_1": "FFT",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Ramza",
+        "type_en": "Forward",
+        "job_en": "Mercenary",
+        "text_en": "When Ramza enters the field, choose 1 [[i]]Job Knight[[/]] of cost 2 or less in your Break Zone. Play it onto the field.",
+        "name_ja": "ラムザ",
+        "type_ja": "フォワード",
+        "job_ja": "傭兵",
+        "text_ja": "ラムザがフィールドに出たとき、あなたのブレイクゾーンにあるコスト2以下の【ジョブ(騎士)】1枚を選ぶ。それをフィールドに出す。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-084C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-084C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4727,
+        "code": "30-085R",
+        "image": "{\"1\": {\"alt\": \"30-085R\", \"title\": \"30-085R\", \"filename\": \"images/cards/full/30-085R_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "R",
+        "cost": "3",
+        "power": "7000",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Lucielle Ovis",
+        "type_en": "Forward",
+        "job_en": "Princess",
+        "text_en": "You can dull 1 active [[i]]Job King[[/]] you control (instead of paying the CP cost) to cast Lucielle Ovis.[[br]]《ダル》: Choose 1 [[i]]Category FFBE[[/]] Forward. It gains Haste until the end of the turn.",
+        "name_ja": "ルティアル・オウィス",
+        "type_ja": "フォワード",
+        "job_ja": "王女",
+        "text_ja": "ルティアル・オウィスはコストを支払う代わりにあなたのコントロールするアクティブ状態の【ジョブ(王)】1体をダルにすることでキャストすることができる。[[br]]《ダル》：【カテゴリ(FFBE)】のフォワード1体を選ぶ。ターン終了時までそれにヘイストを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-085R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-085R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4728,
+        "code": "30-086C/6-106H",
+        "image": null,
+        "element": [
+            "水"
+        ],
+        "rarity": "C",
+        "cost": "5",
+        "power": "9000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Aymeric",
+        "type_en": "Forward",
+        "job_en": "Temple Knight",
+        "text_en": "If Aymeric is dealt damage less than Aymeric's power, the damage becomes 0 instead.[[br]]When Aymeric attacks, all the Forwards other than Aymeric you control gain +2000 power until the end of the turn.",
+        "name_ja": "アイメリク",
+        "type_ja": "フォワード",
+        "job_ja": "神殿騎士団",
+        "text_ja": "アイメリクに自身のパワー未満のダメージが与えられる場合、代わりにそのダメージは0になる。[[br]]アイメリクがアタックしたとき、ターン終了時まであなたのコントロールするアイメリク以外のすべてのフォワードのパワーを+2000する。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-086C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-086C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4729,
+        "code": "30-087C",
+        "image": "{\"1\": {\"alt\": \"30-087C\", \"title\": \"30-087C\", \"filename\": \"images/cards/full/30-087C_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "0",
+        "category_1": "IX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Eiko",
+        "type_en": "Backup",
+        "job_en": "Summoner",
+        "text_en": "When Eiko enters the field, you may discard 1 Summon. When you do so, look at the top 4 cards of your deck. Add 1 card among them to your hand and return the other cards to the bottom of your deck in any order.[[br]]《ダル》, put Eiko into the Break Zone: Choose 1 Summon in your Break Zone. Put it at the bottom of its owner's deck.",
+        "name_ja": "エーコ",
+        "type_ja": "バックアップ",
+        "job_ja": "召喚士",
+        "text_ja": "エーコがフィールドに出たとき、召喚獣1枚を捨ててもよい。そうしたとき、デッキのカードを上から4枚見る。その中から1枚を手札に加え、残りをデッキの1番下に好きな順番で置く。[[br]]《ダル》、エーコをブレイクゾーンに置く：あなたのブレイクゾーンにある召喚獣1枚を選ぶ。それをデッキの1番下に置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-087C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-087C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4730,
+        "code": "30-088R",
+        "image": "{\"1\": {\"alt\": \"30-088R\", \"title\": \"30-088R\", \"filename\": \"images/cards/full/30-088R_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "R",
+        "cost": "2",
+        "power": "0",
+        "category_1": "IX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Garnet",
+        "type_en": "Backup",
+        "job_en": "Princess",
+        "text_en": "If you control a [[i]]Card Name Zidane[[/]] Forward, you can cast Garnet from your Break Zone.[[br]]《ダル》, put Garnet into the Break Zone: Choose 1 [[i]]Category IX[[/]] Forward. It gains +2000 power until the end of the turn.",
+        "name_ja": "ガーネット",
+        "type_ja": "バックアップ",
+        "job_ja": "王女",
+        "text_ja": "あなたがフォワードの【カード名(ジタン)】をコントロールしている場合、あなたはあなたのブレイクゾーンにあるガーネットをキャストすることができる。[[br]]《ダル》、ガーネットをブレイクゾーンに置く：【カテゴリ(IX)】のフォワード1体を選ぶ。ターン終了時までそれのパワーを+2000する。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-088R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-088R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4731,
+        "code": "30-089C",
+        "image": "{\"1\": {\"alt\": \"30-089C\", \"title\": \"30-089C\", \"filename\": \"images/cards/full/30-089C_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "C",
+        "cost": "4",
+        "power": "8000",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Gernsback",
+        "type_en": "Forward",
+        "job_en": "High Dragoon",
+        "text_en": "First Strike[[br]]When Gernsback enters the field or attacks, choose 1 Forward opponent controls. Until the end of the turn, it loses 1000 power for each [[i]]Category FFBE[[/]] Character you control.",
+        "name_ja": "ガーンズバック",
+        "type_ja": "フォワード",
+        "job_ja": "竜脈騎士",
+        "text_ja": "先制攻撃[[br]]ガーンズバックがフィールドに出るかアタックしたとき、対戦相手のコントロールするフォワード1体を選ぶ。ターン終了時までそれのパワーをあなたのコントロールする【カテゴリ(FFBE)】のキャラクター1体につき、－1000する。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-089C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-089C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4732,
+        "code": "30-090C",
+        "image": "{\"1\": {\"alt\": \"30-090C\", \"title\": \"30-090C\", \"filename\": \"images/cards/full/30-090C_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "0",
+        "category_1": "IX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Quina",
+        "type_en": "Backup",
+        "job_en": "Blue Mage",
+        "text_en": "When Quina enters the field, select 1 of the 2 following actions.[[br]]\"Choose 1 Monster of cost 2 or less you control. Break it. Draw 1 card.\"[[br]]\"Choose 1 Monster of cost 2 or less opponent controls. Break it.\"",
+        "name_ja": "クイナ",
+        "type_ja": "バックアップ",
+        "job_ja": "青魔道士",
+        "text_ja": "クイナがフィールドに出たとき、以下から1つを選択する。[[br]]・あなたのコントロールするコスト2以下のモンスター1体を選ぶ。それをブレイクする。カードを1枚引く。[[br]]・対戦相手のコントロールするコスト2以下のモンスター1体を選ぶ。それをブレイクする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-090C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-090C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4733,
+        "code": "30-091C",
+        "image": "{\"6\": {\"alt\": \"30-091C\", \"title\": \"30-091C\", \"filename\": \"images/cards/full/30-091C_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "C",
+        "cost": "2",
+        "power": "0",
+        "category_1": "FFTS",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "White Mage",
+        "type_en": "Backup",
+        "job_en": "Standard Unit",
+        "text_en": "《ダル》, put White Mage into the Break Zone: Choose 1 Forward you control. During this turn, if it is dealt damage by abilities, the damage becomes 0 instead.",
+        "name_ja": "白魔道士",
+        "type_ja": "バックアップ",
+        "job_ja": "一般兵",
+        "text_ja": "《ダル》、白魔道士をブレイクゾーンに置く：あなたのコントロールするフォワード1体を選ぶ。このターン、それにアビリティからダメージが与えられる場合、代わりにそのダメージは0になる。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-091C_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-091C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-091C_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-091C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4734,
+        "code": "30-092R",
+        "image": "{\"1\": {\"alt\": \"30-092R\", \"title\": \"30-092R\", \"filename\": \"images/cards/full/30-092R_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "R",
+        "cost": "4",
+        "power": "8000",
+        "category_1": "IX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Steiner",
+        "type_en": "Forward",
+        "job_en": "Knight",
+        "text_en": "When Steiner enters the field or attacks, if you control a Forward of an Element other than Water, draw 1 card.[[br]][[s]]Rend Power[[/]] 《S》《ダル》: Choose 1 Forward. Halve its power until the end of the turn (round down to the nearest 1000).",
+        "name_ja": "スタイナー",
+        "type_ja": "フォワード",
+        "job_ja": "騎士",
+        "text_ja": "スタイナーがフィールドに出るかアタックしたとき、あなたが水属性以外のフォワードをコントロールしている場合、カードを1枚引く。[[br]][[s]]パワーブレイク[[/]] 《S》《ダル》：フォワード1体を選ぶ。ターン終了時までそれのパワーを半分にする(1000未満は切り捨てる)。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-092R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-092R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4735,
+        "code": "30-093R",
+        "image": "{\"1\": {\"alt\": \"30-093R\", \"title\": \"30-093R\", \"filename\": \"images/cards/full/30-093R_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "R",
+        "cost": "2",
+        "power": "5000",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Deah",
+        "type_en": "Forward",
+        "job_en": "Sword Sorcerer",
+        "text_en": "When Deah enters the field, if you control 2 or more [[i]]Category FFBE[[/]] Characters, draw 1 card.",
+        "name_ja": "ディアー",
+        "type_ja": "フォワード",
+        "job_ja": "ソードソーサラー",
+        "text_ja": "ディアーがフィールドに出たとき、あなたが【カテゴリ(FFBE)】のキャラクターを2体以上コントロールしている場合、カードを1枚引く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-093R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-093R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4736,
+        "code": "30-094R",
+        "image": "{\"1\": {\"alt\": \"30-094R\", \"title\": \"30-094R\", \"filename\": \"images/cards/full/30-094R_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "R",
+        "cost": "2",
+        "power": "8000",
+        "category_1": "VII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Midgardsormr",
+        "type_en": "Monster",
+        "job_en": "Giant Serpent",
+        "text_en": "If any cards you own are removed from the game, Midgardsormr also becomes a Forward with 8000 power.[[br]]If Midgardsormr is dealt damage by Elements other than Ice, reduce the damage by 3000 instead.[[br]]When Midgardsormr attacks, choose 1 Forward opponent controls. It loses 3000 power until the end of the turn.",
+        "name_ja": "ミドガルズオルム",
+        "type_ja": "モンスター",
+        "job_ja": "大蛇",
+        "text_ja": "ゲームから除外されているあなたのカードが1枚以上ある場合、ミドガルズオルムはパワー8000のフォワードとしても扱う。[[br]]ミドガルズオルムに氷属性以外からダメージが与えられる場合、代わりにそのダメージは3000減る。[[br]]ミドガルズオルムがアタックしたとき、対戦相手のコントロールするフォワード1体を選ぶ。ターン終了時までそれのパワーを－3000する。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-094R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-094R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4737,
+        "code": "30-095C",
+        "image": "{\"1\": {\"alt\": \"30-095C\", \"title\": \"30-095C\", \"filename\": \"images/cards/full/30-095C_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "6000",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "1",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Melo",
+        "type_en": "Forward",
+        "job_en": "Hollow Keeper/Black Mage",
+        "text_en": "[[ex]]EX BURST[[/]] When Melo enters the field, choose 1 Forward opponent controls. It loses 4000 power until the end of the turn. If you have 10 or more [[i]]Category FFBE[[/]] cards in your Break Zone, it loses 8000 power until the end of the turn instead.",
+        "name_ja": "メロイ",
+        "type_ja": "フォワード",
+        "job_ja": "ホロウキーパーズ/黒魔道士",
+        "text_ja": "[[ex]]EX BURST[[/]] メロイがフィールドに出たとき、対戦相手のコントロールするフォワード1体を選ぶ。ターン終了時までそれのパワーを－4000する。あなたのブレイクゾーンに【カテゴリ(FFBE)】のカードが10枚以上ある場合、代わりにターン終了時までそれのパワーを－8000する。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-095C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-095C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4738,
+        "code": "30-096L",
+        "image": "{\"1\": {\"alt\": \"30-096L\", \"title\": \"30-096L\", \"filename\": \"images/cards/full/30-096L_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "L",
+        "cost": "5",
+        "power": "7000",
+        "category_1": "X",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Yuna",
+        "type_en": "Forward",
+        "job_en": "Summoner",
+        "text_en": "If you control 2 or more [[i]]Job Guardian[[/]] Forwards, Yuna cannot be broken.[[br]]When Yuna enters the field, reveal the top 5 cards of your deck. Add 1 [[i]]Category X[[/]] Character among them to your hand and return the other cards to the bottom of your deck in any order. Then, you may play 1 [[i]]Job Guardian[[/]] of cost 4 or less from your hand onto the field.",
+        "name_ja": "ユウナ",
+        "type_ja": "フォワード",
+        "job_ja": "召喚士",
+        "text_ja": "あなたが【ジョブ(ガード)】のフォワードを2体以上コントロールしている場合、ユウナはブレイクされない。[[br]]ユウナがフィールドに出たとき、デッキのカードを上から5枚公開する。その中から【カテゴリ(X)】のキャラクターカード1枚を手札に加え、残りをデッキの1番下に好きな順番で置く。その後、あなたの手札からコスト4以下の【ジョブ(ガード)】1枚をフィールドに出してもよい。[[br]]",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-096L_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-096L_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4739,
+        "code": "30-097C",
+        "image": "{\"1\": {\"alt\": \"30-097C\", \"title\": \"30-097C\", \"filename\": \"images/cards/full/30-097C_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "C",
+        "cost": "1",
+        "power": "0",
+        "category_1": "FFEX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Leviathan",
+        "type_en": "Summon",
+        "job_en": "",
+        "text_en": "Choose 1 Forward of cost 4 opponent controls. Return it to its owner's hand.",
+        "name_ja": "リヴァイアサン",
+        "type_ja": "召喚獣",
+        "job_ja": "",
+        "text_ja": "対戦相手のコントロールするコスト4のフォワード1体を選ぶ。それを手札に戻す。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-097C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-097C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4740,
+        "code": "30-098H",
+        "image": "{\"1\": {\"alt\": \"30-098H\", \"title\": \"30-098H\", \"filename\": \"images/cards/full/30-098H_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "H",
+        "cost": "2",
+        "power": "5000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Lucia (XIV)",
+        "type_en": "Forward",
+        "job_en": "Temple Knight",
+        "text_en": "If you control a [[i]]Card Name Aymeric[[/]], the cost required to cast Lucia (XIV) is reduced by 2.[[br]]When a Forward of power 9000 or more you control attacks, draw 1 card.[[br]][[i]]Damage 3 --[[/]] Lucia (XIV) gains +2000 power.",
+        "name_ja": "ルキア",
+        "type_ja": "フォワード",
+        "job_ja": "神殿騎士団",
+        "text_ja": "あなたが【カード名(アイメリク)】をコントロールしている場合、ルキアをキャストするためのコストは2減る。[[br]]あなたのコントロールするパワー9000以上のフォワード1体がアタックするたび、カードを1枚引く。[[br]][[i]]Damage 3 --[[/]] ルキアのパワーは+2000される。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-098H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-098H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4741,
+        "code": "30-099H",
+        "image": "{\"6\": {\"alt\": \"30-099H\", \"title\": \"30-099H\", \"filename\": \"images/cards/full/30-099H_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "H",
+        "cost": "4",
+        "power": "7000",
+        "category_1": "II",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Leila",
+        "type_en": "Forward",
+        "job_en": "Pirate/Rebel",
+        "text_en": "When Leila enters the field, draw 1 card.[[br]]Put 1 [[i]]Job Rebel[[/]] other than Leila into the Break Zone: Your opponent selects 1 Forward they control. Put it into the Break Zone. You can only use this ability once per turn.",
+        "name_ja": "レイラ",
+        "type_ja": "フォワード",
+        "job_ja": "海賊/反乱軍",
+        "text_ja": "レイラがフィールドに出たとき、カードを1枚引く。[[br]]レイラ以外の【ジョブ(反乱軍)】1体をブレイクゾーンに置く：対戦相手は自分のコントロールするフォワード1体を選択する。それをブレイクゾーンに置く。このアビリティは1ターンに1度しか使えない。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-099H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-099H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-099H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-099H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4742,
+        "code": "30-100L",
+        "image": "{\"6\": {\"alt\": \"30-100L\", \"title\": \"30-100L\", \"filename\": \"images/cards/full/30-100L_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "L",
+        "cost": "4",
+        "power": "8000",
+        "category_1": "III",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Refia",
+        "type_en": "Forward",
+        "job_en": "Warrior of Light",
+        "text_en": "When Refia enters the field, you may play 1 Multi-Element Forward of cost 4 or less from your hand onto the field.[[br]]At the beginning of the Attack Phase during each of your turns, choose 1 Forward opponent controls. If you control 3 or more Multi-Element Forwards, put it at the bottom of its owner's deck.",
+        "name_ja": "レフィア",
+        "type_ja": "フォワード",
+        "job_ja": "光の戦士",
+        "text_ja": "レフィアがフィールドに出たとき、あなたの手札からコスト4以下の多属性のフォワード1枚をフィールドに出してもよい。[[br]]あなたのアタックフェイズ開始時、対戦相手のコントロールするフォワード1体を選ぶ。あなたが多属性のフォワードを3体以上コントロールしている場合、それをデッキの1番下に置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-100L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-100L_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-100L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-100L_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4743,
+        "code": "30-101H",
+        "image": "{\"6\": {\"alt\": \"30-101H\", \"title\": \"30-101H\", \"filename\": \"images/cards/full/30-101H_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "H",
+        "cost": "4",
+        "power": "9000",
+        "category_1": "X",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Wakka",
+        "type_en": "Forward",
+        "job_en": "Guardian",
+        "text_en": "When Wakka enters the field, draw 2 cards, then discard 1 card.[[br]]At the end of each of your turns, if you control 6 or more [[i]]Category X[[/]] Forwards, your opponent selects 1 Forward they control. Put it into the Break Zone. Draw 1 card.",
+        "name_ja": "ワッカ",
+        "type_ja": "フォワード",
+        "job_ja": "ガード",
+        "text_ja": "ワッカがフィールドに出たとき、カードを2枚引き、その後手札を1枚捨てる。[[br]]あなたのターン終了時、あなたが【カテゴリ(X)】のフォワードを6体以上コントロールしている場合、対戦相手は自分のコントロールするフォワード1体を選択する。それをブレイクゾーンに置く。カードを1枚引く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-101H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-101H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-101H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-101H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4744,
+        "code": "30-102C",
+        "image": "{\"1\": {\"alt\": \"30-102C\", \"title\": \"30-102C\", \"filename\": \"images/cards/full/30-102C_eg.jpg\"}}",
+        "element": [
+            "水"
+        ],
+        "rarity": "C",
+        "cost": "3",
+        "power": "0",
+        "category_1": "MBM",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Nu Mou",
+        "type_en": "Backup",
+        "job_en": "Standard Unit",
+        "text_en": "When Nu Mou enters the field, reveal the top 4 cards of your deck. Add 1 Fire or Lightning Character among them to your hand and return the other cards to the bottom of your deck in any order.",
+        "name_ja": "ン・モゥ族",
+        "type_ja": "バックアップ",
+        "job_ja": "一般兵",
+        "text_ja": "ン・モゥ族がフィールドに出たとき、デッキのカードを上から4枚公開する。その中から火属性か雷属性のキャラクターカード1枚を手札に加え、残りをデッキの1番下に好きな順番で置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-102C_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-102C_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4745,
+        "code": "30-103L",
+        "image": "{\"1\": {\"alt\": \"30-103L\", \"title\": \"30-103L\", \"filename\": \"images/cards/full/30-103L_eg.jpg\"}}",
+        "element": [
+            "光"
+        ],
+        "rarity": "L",
+        "cost": "5",
+        "power": "10000",
+        "category_1": "MOBIUS &middot; VII",
+        "category_2": "VII",
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Ultima Weapon",
+        "type_en": "Forward",
+        "job_en": "Weapon",
+        "text_en": "At the beginning of the Attack Phase during each of your turns, choose 1 Forward opponent controls. Deal it 10000 damage. Your opponent removes the top 3 cards of their deck from the game.[[br]][[s]]Ultima Beam[[/]] 《S》《4》: Deal 9000 damage to all the Forwards other than [[i]]Job Weapon[[/]].",
+        "name_ja": "アルテマウェポン",
+        "type_ja": "フォワード",
+        "job_ja": "ウェポン",
+        "text_ja": "あなたのアタックフェイズ開始時、対戦相手のコントロールするフォワード1体を選ぶ。それに10000ダメージを与える。対戦相手はデッキのカードを上から3枚ゲームから除外する。[[br]][[s]]アルテマビーム [[/]]《S》《4》：【ジョブ(ウェポン)】以外のすべてのフォワードに9000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-103L_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-103L_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4746,
+        "code": "30-104H",
+        "image": "{\"1\": {\"alt\": \"30-104H\", \"title\": \"30-104H\", \"filename\": \"images/cards/full/30-104H_eg.jpg\"}}",
+        "element": [
+            "光"
+        ],
+        "rarity": "H",
+        "cost": "6",
+        "power": "8000",
+        "category_1": "FFBE",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Jayden Rundall",
+        "type_en": "Forward",
+        "job_en": "King",
+        "text_en": "The [[i]]Category FFBE[[/]] Forwards you control other than Jayden Rundall gain +1000 power.[[br]]When Jayden Rundall enters the field, reveal the top 7 cards of your deck. Play up to 1 [[i]]Category FFBE[[/]] Character of cost 2 or less and up to 1 [[i]]Category FFBE[[/]] Character of cost 4 or less among them onto the field. Then, shuffle the other cards and return them to the bottom of your deck.",
+        "name_ja": "ジェーダン・ランダル",
+        "type_ja": "フォワード",
+        "job_ja": "王",
+        "text_ja": "あなたのコントロールするジェーダン・ランダル以外の【カテゴリ(FFBE)】のフォワードのパワーを+1000する。[[br]]ジェーダン・ランダルがフィールドに出たとき、デッキのカードを上から7枚公開する。その中からコスト2以下の【カテゴリ(FFBE)】のキャラクターカードを最大1枚までと、コスト4以下の【カテゴリ(FFBE)】のキャラクターカードを最大1枚までフィールドに出す。その後、残りをシャッフルしデッキの1番下に置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-104H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-104H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4747,
+        "code": "30-105L",
+        "image": "{\"6\": {\"alt\": \"30-105L\", \"title\": \"30-105L\", \"filename\": \"images/cards/full/30-105L_eg.jpg\"}}",
+        "element": [
+            "闇"
+        ],
+        "rarity": "L",
+        "cost": "9",
+        "power": "9000",
+        "category_1": "VII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Sephiroth",
+        "type_en": "Forward",
+        "job_en": "One-Winged Angel",
+        "text_en": "You can remove 2 [[i]]Card Name Sephiroth[[/]] in your Break Zone from the game (instead of paying the CP cost) to cast Sephiroth.[[br]]When Sephiroth enters the field, choose 1 Forward. Remove it from the game.",
+        "name_ja": "セフィロス",
+        "type_ja": "フォワード",
+        "job_ja": "片翼の天使",
+        "text_ja": "セフィロスはコストを支払う代わりにあなたのブレイクゾーンにある【カード名(セフィロス)】2枚をゲームから除外することでキャストすることができる。[[br]]セフィロスがフィールドに出たとき、フォワード1体を選ぶ。それをゲームから除外する。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-105L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-105L_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-105L_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-105L_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4748,
+        "code": "30-106H",
+        "image": "{\"1\": {\"alt\": \"30-106H\", \"title\": \"30-106H\", \"filename\": \"images/cards/full/30-106H_eg.jpg\"}}",
+        "element": [
+            "闇"
+        ],
+        "rarity": "H",
+        "cost": "5",
+        "power": "8000",
+        "category_1": "XI",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Shadow Lord",
+        "type_en": "Forward",
+        "job_en": "Kindred",
+        "text_en": "When Shadow Lord enters the field, choose 1 [[i]]Category XI[[/]] Forward of cost 6 or less in your Break Zone. Play it onto the field.[[br]]《ダル》: Choose 1 Forward of cost 2 or less. Break it.",
+        "name_ja": "闇の王",
+        "type_ja": "フォワード",
+        "job_ja": "闇の血族",
+        "text_ja": "闇の王がフィールドに出たとき、あなたのブレイクゾーンにあるコスト6以下の【カテゴリ(XI)】のフォワード1枚を選ぶ。それをフィールドに出す。[[br]]《ダル》：コスト2以下のフォワード1体を選ぶ。それをブレイクする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-106H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-106H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4749,
+        "code": "30-107H",
+        "image": "{\"1\": {\"alt\": \"30-107H\", \"title\": \"30-107H\", \"filename\": \"images/cards/full/30-107H_eg.jpg\"}}",
+        "element": [
+            "火",
+            "氷"
+        ],
+        "rarity": "H",
+        "cost": "5",
+        "power": "7000",
+        "category_1": "VI",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Terra",
+        "type_en": "Forward",
+        "job_en": "Magitek Knight",
+        "text_en": "When Terra enters the field, choose 1 Forward opponent controls. Deal it 1000 damage for each [[i]]Category VI[[/]] Character you control. Draw 1 card.[[br]]When Terra enters the field, choose 1 Forward opponent controls. Deal it 1000 damage for each [[i]]Category VI[[/]] Character you control. Your opponent discards 1 card.",
+        "name_ja": "ティナ",
+        "type_ja": "フォワード",
+        "job_ja": "魔導戦士",
+        "text_ja": "ティナがフィールドに出たとき、対戦相手のコントロールするフォワード1体を選ぶ。それにあなたのコントロールする【カテゴリ(VI)】のキャラクター1体につき、1000ダメージを与える。カードを1枚引く。[[br]]ティナがフィールドに出たとき、対戦相手のコントロールするフォワード1体を選ぶ。それにあなたのコントロールする【カテゴリ(VI)】のキャラクター1体につき、1000ダメージを与える。対戦相手は手札を1枚捨てる。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-107H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-107H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4750,
+        "code": "30-108R",
+        "image": "{\"1\": {\"alt\": \"30-108R\", \"title\": \"30-108R\", \"filename\": \"images/cards/full/30-108R_eg.jpg\"}}",
+        "element": [
+            "火",
+            "氷"
+        ],
+        "rarity": "R",
+        "cost": "4",
+        "power": "8000",
+        "category_1": "XIII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Lightning",
+        "type_en": "Forward",
+        "job_en": "Knight of Etro",
+        "text_en": "When Lightning or a Forward enters your field other than from your hand, choose 1 Forward opponent controls. Deal it 5000 damage.[[br]]When a Forward enters your opponent's field other than from their hand, break that Forward.[[br]][[s]]Elude[[/]] 《S》《1》: Remove Lightning from the game. Then, play Lightning onto the field.",
+        "name_ja": "ライトニング",
+        "type_ja": "フォワード",
+        "job_ja": "エトロの騎士",
+        "text_ja": "あなたのフィールドに手札以外からライトニングかフォワード1体が出るたび、対戦相手のコントロールするフォワード1体を選ぶ。それに5000ダメージを与える。[[br]]対戦相手のフィールドに手札以外からフォワード1体が出るたび、そのフォワードをブレイクする。[[br]][[s]]残像回避[[/]] 《S》《1》：ライトニングをゲームから除外する。その後、ライトニングをフィールドに出す。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-108R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-108R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4751,
+        "code": "30-109R",
+        "image": "{\"1\": {\"alt\": \"30-109R\", \"title\": \"30-109R\", \"filename\": \"images/cards/full/30-109R_eg.jpg\"}}",
+        "element": [
+            "氷",
+            "風"
+        ],
+        "rarity": "R",
+        "cost": "3",
+        "power": "9000",
+        "category_1": "IX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Kuja",
+        "type_en": "Forward",
+        "job_en": "Genome",
+        "text_en": "When Kuja is chosen by your opponent's Summon or ability, select 1 of the 2 following actions.[[br]]\"Your opponent discards 2 cards.\"[[br]]\"Activate all the Characters you control. Draw 1 card.\"",
+        "name_ja": "クジャ",
+        "type_ja": "フォワード",
+        "job_ja": "ジェノム",
+        "text_ja": "クジャが対戦相手の召喚獣やアビリティによって選ばれたとき、以下から1つを選択する。[[br]]・対戦相手は手札を2枚捨てる。[[br]]・あなたのコントロールするすべてのキャラクターをアクティブにする。カードを1枚引く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-109R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-109R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4752,
+        "code": "30-110H",
+        "image": "{\"6\": {\"alt\": \"30-110H\", \"title\": \"30-110H\", \"filename\": \"images/cards/full/30-110H_eg.jpg\"}}",
+        "element": [
+            "氷",
+            "風"
+        ],
+        "rarity": "H",
+        "cost": "5",
+        "power": "8000",
+        "category_1": "II",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "The Emperor",
+        "type_en": "Forward",
+        "job_en": "Emperor",
+        "text_en": "When The Emperor enters the field, activate all the Backups you control. Your opponent discards 1 card.",
+        "name_ja": "皇帝",
+        "type_ja": "フォワード",
+        "job_ja": "皇帝",
+        "text_ja": "皇帝がフィールドに出たとき、あなたのコントロールするすべてのバックアップをアクティブにする。対戦相手は手札を1枚捨てる。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-110H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-110H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-110H_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-110H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4753,
+        "code": "30-111H",
+        "image": "{\"1\": {\"alt\": \"30-111H\", \"title\": \"30-111H\", \"filename\": \"images/cards/full/30-111H_eg.jpg\"}}",
+        "element": [
+            "風",
+            "土"
+        ],
+        "rarity": "H",
+        "cost": "5",
+        "power": "8000",
+        "category_1": "VI",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Gau",
+        "type_en": "Forward",
+        "job_en": "Wild Child",
+        "text_en": "You can dull 1 active Wind Monster you control and 1 active Earth Monster you control (instead of paying the CP cost) to cast Gau.[[br]]When Gau enters the field, reveal the top 5 cards of your deck. Play 1 Monster of cost 3 or less among them onto the field and return the other cards to the bottom of your deck in any order.",
+        "name_ja": "ガウ",
+        "type_ja": "フォワード",
+        "job_ja": "野生児",
+        "text_ja": "ガウはコストを支払う代わりにあなたのコントロールするアクティブ状態の風属性のモンスター1体とアクティブ状態の土属性のモンスター1体をダルにすることでキャストすることができる。[[br]]ガウがフィールドに出たとき、デッキのカードを上から5枚公開する。その中からコスト3以下のモンスター1枚をフィールドに出し、残りをデッキの1番下に好きな順番で置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-111H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-111H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4754,
+        "code": "30-112R",
+        "image": "{\"1\": {\"alt\": \"30-112R\", \"title\": \"30-112R\", \"filename\": \"images/cards/full/30-112R_eg.jpg\"}}",
+        "element": [
+            "風",
+            "土"
+        ],
+        "rarity": "R",
+        "cost": "4",
+        "power": "7000",
+        "category_1": "PICTLOGICA &middot; II",
+        "category_2": "II",
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Maria",
+        "type_en": "Forward",
+        "job_en": "Warrior/Rebel",
+        "text_en": "When Maria enters the field, choose 1 Character in your Break Zone. Add it to your hand.[[br]]When Maria attacks, activate all the Characters you control.",
+        "name_ja": "マリア",
+        "type_ja": "フォワード",
+        "job_ja": "戦士/反乱軍",
+        "text_ja": "マリアがフィールドに出たとき、あなたのブレイクゾーンにあるキャラクターカード1枚を選ぶ。それを手札に加える。[[br]]マリアがアタックしたとき、あなたのコントロールするすべてのキャラクターをアクティブにする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-112R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-112R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4755,
+        "code": "30-113R",
+        "image": "{\"1\": {\"alt\": \"30-113R\", \"title\": \"30-113R\", \"filename\": \"images/cards/full/30-113R_eg.jpg\"}}",
+        "element": [
+            "土",
+            "雷"
+        ],
+        "rarity": "R",
+        "cost": "6",
+        "power": "9000",
+        "category_1": "VII",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Cloud",
+        "type_en": "Forward",
+        "job_en": "Merc",
+        "text_en": "When Cloud enters the field, select up to 2 of the 3 following actions.[[br]]\"Choose 1 Character of cost 2 or less in your Break Zone. Play it onto the field.\"[[br]]\"Choose 1 Forward of cost 3 or less. Break it.\"[[br]]\"Cloud gains Haste until the end of the turn.\"",
+        "name_ja": "クラウド",
+        "type_ja": "フォワード",
+        "job_ja": "なんでも屋",
+        "text_ja": "クラウドがフィールドに出たとき、以下から最大2つまで選択する。[[br]]・あなたのブレイクゾーンにあるコスト2以下のキャラクターカード1枚を選ぶ。それをフィールドに出す。[[br]]・コスト3以下のフォワード1体を選ぶ。それをブレイクする。[[br]]・ターン終了時までクラウドはヘイストを得る。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-113R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-113R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4756,
+        "code": "30-114H",
+        "image": "{\"1\": {\"alt\": \"30-114H\", \"title\": \"30-114H\", \"filename\": \"images/cards/full/30-114H_eg.jpg\"}}",
+        "element": [
+            "土",
+            "雷"
+        ],
+        "rarity": "H",
+        "cost": "4",
+        "power": "7000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Minfilia",
+        "type_en": "Forward",
+        "job_en": "Oracle of Light",
+        "text_en": "When Minfilia enters the field, reveal the top 4 cards of your deck. Add 1 [[i]]Category XIV[[/]] Character among them to your hand and return the other cards to the bottom of your deck in any order.[[br]]《0》: During this turn, the cost required to cast your next [[i]]Category XIV[[/]] Character is reduced by 2. You can only use this ability during your turn and only once per turn.",
+        "name_ja": "ミンフィリア",
+        "type_ja": "フォワード",
+        "job_ja": "光の巫女",
+        "text_ja": "ミンフィリアがフィールドに出たとき、デッキのカードを上から4枚公開する。その中から【カテゴリ(XIV)】のキャラクターカード1枚を手札に加え、残りをデッキの1番下に好きな順番で置く。[[br]]《0》：このターン、あなたが次に【カテゴリ(XIV)】のキャラクターカードをキャストするためのコストは2減る。このアビリティはあなたのターンにしか使えず、1ターンに1度しか使えない。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-114H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-114H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4757,
+        "code": "30-115R",
+        "image": "{\"1\": {\"alt\": \"30-115R\", \"title\": \"30-115R\", \"filename\": \"images/cards/full/30-115R_eg.jpg\"}}",
+        "element": [
+            "雷",
+            "水"
+        ],
+        "rarity": "R",
+        "cost": "4",
+        "power": "8000",
+        "category_1": "XI",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Mumor",
+        "type_en": "Forward",
+        "job_en": "Heroine of Vana'diel/Dancer",
+        "text_en": "At the beginning of the Attack Phase during each of your turns, activate all the [[i]]Job Dancer[[/]] and [[i]]Card Name Dancer[[/]] you control.[[br]]Dull 3 active [[i]]Job Dancer[[/]] and/or [[i]]Card Name Dancer[[/]]: Choose 1 Multi-Element Forward. Break it.",
+        "name_ja": "ミュモル",
+        "type_ja": "フォワード",
+        "job_ja": "ヴァナ・ディールのアイドル/踊り子",
+        "text_ja": "あなたのアタックフェイズ開始時、あなたのコントロールするすべての【ジョブ/カード名(踊り子)】をアクティブにする。[[br]]アクティブ状態の【ジョブ/カード名(踊り子)】3体をダルにする：多属性のフォワード1体を選ぶ。それをブレイクする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-115R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-115R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4758,
+        "code": "30-116H",
+        "image": "{\"1\": {\"alt\": \"30-116H\", \"title\": \"30-116H\", \"filename\": \"images/cards/full/30-116H_eg.jpg\"}}",
+        "element": [
+            "雷",
+            "水"
+        ],
+        "rarity": "H",
+        "cost": "5",
+        "power": "10000",
+        "category_1": "MBM",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Yiazmat",
+        "type_en": "Forward",
+        "job_en": "Dragon",
+        "text_en": "When Yiazmat enters the field or at the beginning of Main Phase 1 during each of your turns, you may remove 5 [[i]]Category MBM[[/]] cards in your Break Zone from the game. When you do so, choose up to 1 Forward opponent controls and up to 1 Monster opponent controls. Break them. Yiazmat deals your opponent 1 point of damage.",
+        "name_ja": "ヤズマット",
+        "type_ja": "フォワード",
+        "job_ja": "竜",
+        "text_ja": "ヤズマットがフィールドに出るかあなたの第1メインフェイズ開始時、あなたのブレイクゾーンにある【カテゴリ(MBM)】のカード5枚をゲームから除外してもよい。そうしたとき、対戦相手のコントロールするフォワードとモンスターをそれぞれ最大1体まで選ぶ。それらをブレイクする。ヤズマットは対戦相手に1点のダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-116H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-116H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4759,
+        "code": "30-117R",
+        "image": "{\"1\": {\"alt\": \"30-117R\", \"title\": \"30-117R\", \"filename\": \"images/cards/full/30-117R_eg.jpg\"}}",
+        "element": [
+            "水",
+            "火"
+        ],
+        "rarity": "R",
+        "cost": "4",
+        "power": "9000",
+        "category_1": "DFF &middot; X",
+        "category_2": "X",
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Tidus",
+        "type_en": "Forward",
+        "job_en": "Guardian",
+        "text_en": "When Tidus enters the field, select 1 of the 2 following actions.[[br]]\"Choose 1 Forward opponent controls. Return it to its owner's hand.\"[[br]]\"Choose 1 Forward opponent controls. Deal it 8000 damage.\"",
+        "name_ja": "ティーダ",
+        "type_ja": "フォワード",
+        "job_ja": "ガード",
+        "text_ja": "ティーダがフィールドに出たとき、以下から1つを選択する。[[br]]・対戦相手のコントロールするフォワード1体を選ぶ。それを手札に戻す。[[br]]・対戦相手のコントロールするフォワード1体を選ぶ。それに8000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-117R_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-117R_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4760,
+        "code": "30-118H",
+        "image": "{\"1\": {\"alt\": \"30-118H\", \"title\": \"30-118H\", \"filename\": \"images/cards/full/30-118H_eg.jpg\"}}",
+        "element": [
+            "水",
+            "火"
+        ],
+        "rarity": "H",
+        "cost": "3",
+        "power": "7000",
+        "category_1": "IX",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Freya",
+        "type_en": "Forward",
+        "job_en": "Dragoon",
+        "text_en": "If you control 3 or more [[i]]Category IX[[/]] Characters, the cost required to cast Freya is reduced by 3.[[br]]Haste[[br]]When Freya attacks, choose 1 Forward opponent controls. Until the end of the turn, it loses 2000 power for each [[i]]Category IX[[/]] Forward you control.",
+        "name_ja": "フライヤ",
+        "type_ja": "フォワード",
+        "job_ja": "竜騎士",
+        "text_ja": "あなたが【カテゴリ(IX)】のキャラクターを3体以上コントロールしている場合、フライヤをキャストするためのコストは3減る。[[br]]ヘイスト[[br]]フライヤがアタックしたとき、対戦相手のコントロールするフォワード1体を選ぶ。ターン終了時までそれのパワーをあなたのコントロールする【カテゴリ(IX)】のフォワード1体につき、－2000する。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-118H_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-118H_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4761,
+        "code": "30-119S",
+        "image": "{\"1\": {\"alt\": \"30-119S\", \"title\": \"30-119S\", \"filename\": \"images/cards/full/30-119S_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "S",
+        "cost": "1",
+        "power": "9000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Yeti",
+        "type_en": "Monster",
+        "job_en": "Yeti",
+        "text_en": "When your opponent discards 1 or more cards due to your Summons or abilities, Yeti also becomes a Forward with 9000 power. (This effect does not end at the end of the turn.) This ability will not trigger if Yeti is a Forward.",
+        "name_ja": "イエティ",
+        "type_ja": "モンスター",
+        "job_ja": "雪男",
+        "text_ja": "あなたの召喚獣やアビリティによって対戦相手が手札を1枚以上捨てたとき、イエティはパワー9000のフォワードとしても扱う(この効果はターン終了時に終わらない)。このアビリティはイエティがフォワードの場合には発動しない。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-119S_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-119S_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4762,
+        "code": "30-120S",
+        "image": "{\"1\": {\"alt\": \"30-120S\", \"title\": \"30-120S\", \"filename\": \"images/cards/full/30-120S_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "S",
+        "cost": "2",
+        "power": "5000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Emmanellain",
+        "type_en": "Forward",
+        "job_en": "Knight",
+        "text_en": "When Emmanellain enters the field, choose 1 Character. Freeze it.[[br]]When Emmanellain attacks, choose 1 Character. If Emmanellain has 7000 power or more, dull it and Freeze it.[[br]][[i]]Damage 3 --[[/]] Emmanellain gains +2000 power.",
+        "name_ja": "エマネラン",
+        "type_ja": "フォワード",
+        "job_ja": "騎士",
+        "text_ja": "エマネランがフィールドに出たとき、キャラクター1体を選ぶ。それを凍結させる。[[br]]エマネランがアタックしたとき、キャラクター1体を選ぶ。エマネランのパワーが7000以上の場合、それをダルにし、凍結させる。[[br]][[i]]Damage 3 --[[/]] エマネランのパワーは+2000される。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-120S_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-120S_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4763,
+        "code": "30-121S",
+        "image": "{\"6\": {\"alt\": \"30-121S\", \"title\": \"30-121S\", \"filename\": \"images/cards/full/30-121S_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "S",
+        "cost": "4",
+        "power": "8000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "1",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Haurchefant",
+        "type_en": "Forward",
+        "job_en": "Knight",
+        "text_en": "[[ex]]EX BURST[[/]] When Haurchefant enters the field, choose 1 Forward opponent controls. If you control 5 or more [[i]]Category XIV[[/]] Characters, break it.[[br]]Put Haurchefant into the Break Zone: Choose 1 Forward. During this turn, the next damage dealt to it becomes 0 instead.",
+        "name_ja": "オルシュファン",
+        "type_ja": "フォワード",
+        "job_ja": "騎士",
+        "text_ja": "[[ex]]EX BURST[[/]] オルシュファンがフィールドに出たとき、対戦相手のコントロールするフォワード1体を選ぶ。あなたが【カテゴリ(XIV)】のキャラクターを5体以上コントロールしている場合、それをブレイクする。[[br]]オルシュファンをブレイクゾーンに置く：フォワード1体を選ぶ。このターン、次にそれにダメージが与えられる場合、代わりにそのダメージは0になる。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-121S_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-121S_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-121S_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-121S_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4764,
+        "code": "30-122S",
+        "image": "{\"1\": {\"alt\": \"30-122S\", \"title\": \"30-122S\", \"filename\": \"images/cards/full/30-122S_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "S",
+        "cost": "5",
+        "power": "9000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Nidhogg",
+        "type_en": "Forward",
+        "job_en": "The First Brood",
+        "text_en": "Brave[[br]]When Nidhogg enters the field, your opponent randomly discards 1 card.[[br]][[s]]Akh Morn[[/]] 《S》《氷》《氷》《ダル》: Choose up to 3 Forwards. Break them.",
+        "name_ja": "ニーズヘッグ",
+        "type_ja": "フォワード",
+        "job_ja": "七大天竜",
+        "text_ja": "ブレイブ[[br]]ニーズヘッグがフィールドに出たとき、対戦相手は無作為に手札を1枚捨てる。[[br]][[s]]アク・モーン[[/]][[i]] [[/]]《S》《氷》《氷》《ダル》：フォワードを最大3体まで選ぶ。それらをブレイクする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-122S_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-122S_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4765,
+        "code": "30-123S",
+        "image": "{\"1\": {\"alt\": \"30-123S\", \"title\": \"30-123S\", \"filename\": \"images/cards/full/30-123S_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "S",
+        "cost": "3",
+        "power": "0",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Count Fortemps",
+        "type_en": "Backup",
+        "job_en": "Member of the High Houses of Ishgard",
+        "text_en": "When Count Fortemps enters the field, you may search for 1 [[i]]Category XIV[[/]] Forward and add it to your hand.",
+        "name_ja": "フォルタン伯爵",
+        "type_ja": "バックアップ",
+        "job_ja": "イシュガルド四大名家",
+        "text_ja": "フォルタン伯爵がフィールドに出たとき、【カテゴリ(XIV)】のフォワード1枚をサーチし、手札に加えてもよい。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-123S_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-123S_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4766,
+        "code": "30-124S",
+        "image": "{\"1\": {\"alt\": \"30-124S\", \"title\": \"30-124S\", \"filename\": \"images/cards/full/30-124S_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "S",
+        "cost": "6",
+        "power": "10000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Dragon-king Thordan",
+        "type_en": "Forward",
+        "job_en": "Primal",
+        "text_en": "Dragon-king Thordan is also [[i]]Card Name Thordan VII[[/]] in all situations.[[br]]At the beginning of the Attack Phase during each of your turns, choose 1 Forward opponent controls. Deal it 8000 damage.[[br]]《氷》《氷》《雷》《雷》《ダル》: Deal 9000 damage to all the Forwards opponent controls.",
+        "name_ja": "騎竜神トールダン",
+        "type_ja": "フォワード",
+        "job_ja": "蛮神",
+        "text_ja": "騎竜神トールダンはすべての領域で【カード名(イシュガルド教皇)】でもある。[[br]]あなたのアタックフェイズ開始時、対戦相手のコントロールするフォワード1体を選ぶ。それに8000ダメージを与える。[[br]]《氷》《氷》《雷》《雷》《ダル》：対戦相手のコントロールするすべてのフォワードに9000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-124S_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-124S_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4767,
+        "code": "30-125S",
+        "image": "{\"1\": {\"alt\": \"30-125S\", \"title\": \"30-125S\", \"filename\": \"images/cards/full/30-125S_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "S",
+        "cost": "1",
+        "power": "0",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "1",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Coeurlregina",
+        "type_en": "Monster",
+        "job_en": "Coeurl",
+        "text_en": "《雷》《ダル》: Search for 1 [[i]]Job Coeurl[[/]] and add it to your hand.[[br]]《ダル》, put Coeurlregina into the Break Zone: Choose 1 Forward. Deal it 3000 damage.",
+        "name_ja": "クァールレギナ",
+        "type_ja": "モンスター",
+        "job_ja": "クァール",
+        "text_ja": "《雷》《ダル》：【ジョブ(クァール)】1枚をサーチし、手札に加える。[[br]]《ダル》、クァールレギナをブレイクゾーンに置く：フォワード1体を選ぶ。それに3000ダメージを与える。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-125S_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-125S_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4768,
+        "code": "30-126S",
+        "image": "{\"1\": {\"alt\": \"30-126S\", \"title\": \"30-126S\", \"filename\": \"images/cards/full/30-126S_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "S",
+        "cost": "3",
+        "power": "5000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Cid Garlond",
+        "type_en": "Forward",
+        "job_en": "Member of the Garlond Ironworks",
+        "text_en": "When Cid Garlond enters the field, choose 1 [[i]]Category XIV[[/]] Forward other than [[i]]Card Name Cid Garlond[[/]] in your Break Zone. Add it to your hand.[[br]]Put Cid Garlond into the Break Zone: Choose 1 Forward. It gains +3000 power until the end of the turn.",
+        "name_ja": "シド・ガーロンド",
+        "type_ja": "フォワード",
+        "job_ja": "ガーロンド・アイアンワークス",
+        "text_ja": "シド・ガーロンドがフィールドに出たとき、あなたのブレイクゾーンにある【カード名(シド・ガーロンド)】以外の【カテゴリ(XIV)】のフォワード1枚を選ぶ。それを手札に加える。[[br]]シド・ガーロンドをブレイクゾーンに置く：フォワード1体を選ぶ。ターン終了時までそれのパワーを+3000する。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-126S_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-126S_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4769,
+        "code": "30-127S",
+        "image": "{\"6\": {\"alt\": \"30-127S\", \"title\": \"30-127S\", \"filename\": \"images/cards/full/30-127S_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "S",
+        "cost": "2",
+        "power": "0",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "1",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Tataru",
+        "type_en": "Backup",
+        "job_en": "Scion of the Seventh Dawn",
+        "text_en": "[[ex]]EX BURST[[/]] When Tataru enters the field, if you control 4 or more [[i]]Category XIV[[/]] Characters, draw 1 card.",
+        "name_ja": "タタル",
+        "type_ja": "バックアップ",
+        "job_ja": "暁の血盟",
+        "text_ja": "[[ex]]EX BURST[[/]] タタルがフィールドに出たとき、あなたが【カテゴリ(XIV)】のキャラクターを4体以上コントロールしている場合、カードを1枚引く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-127S_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-127S_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-127S_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-127S_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4770,
+        "code": "30-128S",
+        "image": "{\"6\": {\"alt\": \"30-128S\", \"title\": \"30-128S\", \"filename\": \"images/cards/full/30-128S_eg.jpg\"}}",
+        "element": [
+            "氷"
+        ],
+        "rarity": "S",
+        "cost": "7",
+        "power": "5000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Ysayle",
+        "type_en": "Forward",
+        "job_en": "Lady Iceheart",
+        "text_en": "[[i]]Limit Break -- 2[[/]][[br]]When Ysayle enters the field, choose up to the same number of Characters as the [[i]]Category XIV[[/]] Characters you control. Freeze them.",
+        "name_ja": "イゼル",
+        "type_ja": "フォワード",
+        "job_ja": "氷の巫女",
+        "text_ja": "[[i]]Limit Break -- 2[[/]][[br]]イゼルがフィールドに出たとき、あなたのコントロールする【カテゴリ(XIV)】のキャラクターと同じ数までのキャラクターを選ぶ。それらを凍結させる。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-128S_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-128S_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-128S_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-128S_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4771,
+        "code": "30-129S",
+        "image": "{\"6\": {\"alt\": \"30-129S\", \"title\": \"30-129S\", \"filename\": \"images/cards/full/30-129S_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "S",
+        "cost": "5",
+        "power": "6000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Alphinaud",
+        "type_en": "Forward",
+        "job_en": "Scion of the Seventh Dawn",
+        "text_en": "[[i]]Limit Break -- 1[[/]][[br]]When Alphinaud enters the field, reveal the top 2 cards of your deck. Add 1 [[i]]Category XIV[[/]] Character among them to your hand and return the other cards to the bottom of your deck in any order.",
+        "name_ja": "アルフィノ",
+        "type_ja": "フォワード",
+        "job_ja": "暁の血盟",
+        "text_ja": "Limit Break -- 1[[br]]アルフィノがフィールドに出たとき、デッキのカードを上から2枚公開する。その中から【カテゴリ(XIV)】のキャラクターカード1枚を手札に加え、残りをデッキの1番下に好きな順番で置く。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-129S_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-129S_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-129S_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-129S_eg.jpg"
+            ]
+        }
+    },
+    {
+        "id": 4772,
+        "code": "30-130S",
+        "image": "{\"6\": {\"alt\": \"30-130S\", \"title\": \"30-130S\", \"filename\": \"images/cards/full/30-130S_eg.jpg\"}}",
+        "element": [
+            "雷"
+        ],
+        "rarity": "S",
+        "cost": "7",
+        "power": "8000",
+        "category_1": "XIV",
+        "category_2": null,
+        "multicard": "0",
+        "ex_burst": "0",
+        "set": [
+            "Memories of Life"
+        ],
+        "name_en": "Estinien",
+        "type_en": "Forward",
+        "job_en": "Dragoon",
+        "text_en": "[[i]]Limit Break -- 2[[/]][[br]]If your opponent controls a Forward of power 9000 or more, Estinien gains Haste.[[br]]When Estinien attacks, choose 1 Forward opponent controls. If you control 4 or more [[i]]Category XIV[[/]] Characters, break it.",
+        "name_ja": "エスティニアン",
+        "type_ja": "フォワード",
+        "job_ja": "竜騎士",
+        "text_ja": "[[i]]Limit Break -- 2[[/]][[br]]対戦相手がパワー9000以上のフォワードをコントロールしている場合、エスティニアンはヘイストを得る。[[br]]エスティニアンがアタックしたとき、対戦相手のコントロールするフォワード1体を選ぶ。あなたが【カテゴリ(XIV)】のキャラクターを4体以上コントロールしている場合、それをブレイクする。",
+        "images_en": {
+            "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-130S_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/30-130S_eg.jpg"
+            ],
+            "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-130S_FL_eg.jpg",
+                "https://fftcg.cdn.sewest.net/images/cards/full/30-130S_eg.jpg"
+            ]
+        }
+    },
+    {
         "id": 667,
         "code": "4-001H",
         "image": "{\"1\": {\"alt\": \"4-001H\", \"title\": \"4-001H\", \"filename\": \"images/cards/full/4-001H_eg.jpg\"}}",
@@ -124284,10 +128791,11 @@
         "power": "8000",
         "category_1": "DFF &middot; VII",
         "category_2": "VII",
-        "multicard": "0",
+        "multicard": "1",
         "ex_burst": "0",
         "set": [
-            "Opus VII"
+            "Opus VII",
+            "Memories of Life"
         ],
         "name_en": "Sephiroth",
         "type_en": "Forward",
@@ -124299,9 +128807,11 @@
         "text_ja": "セフィロスがフィールドに出たとき、対戦相手は手札を2枚捨てる。[[br]] セフィロスがアタックしたとき、対戦相手のコントロールするフォワード1体を選ぶ。対戦相手の手札が0枚の場合、それをダルにし、凍結させる。[[br]][[s]]シャドウフレア [[/]]《S》《氷》：対戦相手は手札を2枚捨てる。このアビリティはあなたのメインフェイズにしか使えない。",
         "images_en": {
             "thumbs": [
+                "https://fftcg.cdn.sewest.net/images/cards/thumbs/7-034L_FL_eg.jpg",
                 "https://fftcg.cdn.sewest.net/images/cards/thumbs/7-034L_eg.jpg"
             ],
             "full": [
+                "https://fftcg.cdn.sewest.net/images/cards/full/7-034L_FL_eg.jpg",
                 "https://fftcg.cdn.sewest.net/images/cards/full/7-034L_eg.jpg"
             ]
         }
